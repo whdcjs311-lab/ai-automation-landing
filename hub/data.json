@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-11-29",
-  "updatedAt": "2026.11.29 11:20 기준 (10:15 블로그 5건 발행 루틴 · 5건 전부 5대 HTML 검수 통과)",
+  "updatedAt": "2026.11.29 11:23 기준 (10:15 블로그 5건 발행 · 11:00~11:21 발행 후 품앗이 보충 10곳 완료)",
   "source": "scheduled-actions/🎁-매일-오전-10시-체험단-자동-신청-및-추천-보고/notes.md · scheduled-actions/📝-네이버-블로그-매일-5건-자동-발행/notes.md · scheduled-actions/🎬-네이버-클립-매일-3건-자동-발행/notes.md",
   "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
  },
@@ -269,8 +269,9 @@
   },
   "engage": {
    "afterPublishTarget": 15,
-   "completed": 5,
-   "note": "공감·댓글·서로이웃 3종 완료 5곳 (landmark-blog·so_onie·camoyun·zelasmash·ryujr1201) · 나머지는 notes.md '남은 일'에 기록"
+   "completed": 15,
+   "note": "공감·댓글·서로이웃 3종 완료 15곳 (오전 5곳 landmark-blog·so_onie·camoyun·zelasmash·ryujr1201 + 11:00~11:21 보충 10곳 na_hyunsil·odukoppa·kiki0468·rlatjgus127f·awc007·drgkdj·dewypick·sta-tio·i-83-love·kimdoubles) · 오늘 하루 누적 25곳(새벽 10 + 발행 후 15)",
+   "dailyTotal": 25
   }
  },
  "brand": {
