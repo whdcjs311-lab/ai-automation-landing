@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-11-29",
-  "updatedAt": "2026.11.29 10:10 기준 (10시 체험단 루틴 · 오늘 마감 풀 상세 확인)",
+  "updatedAt": "2026.11.29 11:20 기준 (10:15 블로그 5건 발행 루틴 · 5건 전부 5대 HTML 검수 통과)",
   "source": "scheduled-actions/🎁-매일-오전-10시-체험단-자동-신청-및-추천-보고/notes.md · scheduled-actions/📝-네이버-블로그-매일-5건-자동-발행/notes.md · scheduled-actions/🎬-네이버-클립-매일-3건-자동-발행/notes.md",
   "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
  },
@@ -54,8 +54,8 @@
   "date": "2026-11-29",
   "blog": {
    "target": 5,
-   "published": 0,
-   "pending": 5
+   "published": 5,
+   "pending": 0
   },
   "clip": {
    "target": 3,
@@ -74,53 +74,58 @@
   "posts": [
    {
     "no": 1,
-    "title": "🧥 롱패딩 8만9,910원, 12월엔 4배 | 기장부터 확인하세요",
+    "title": "🧥 니트 2만5,900원, 63% | 아우터 그대로 이너만 바꾸는 법",
     "url": "https://blog.naver.com/MyBlog.naver",
-    "product": "스파오 베이직 롱패딩 SPJPG4VC01 99,900 → 89,910",
-    "productUrl": "https://naver.me/xnONDD8A",
+    "product": "시크놈 남자니트 워셔블 오버핏 머슬핏 니트 70,000 → 25,900",
+    "productUrl": "https://naver.me/x2YZnHLp",
     "status": "게시 완료",
     "photos": 5,
-    "views": 0
+    "views": 0,
+    "check": "색상 정상(회색1·빨강2·본문0) · 링크 a 1 · 이미지 5 · 태그 15"
    },
    {
     "no": 2,
-    "title": "🧣 패딩조끼 12월 134% 급증 | 4만4,910원 3겹 레이어",
+    "title": "🧣 메리노울 머플러 5만9,250원 | 3만원 니트와 뭐가 다른가",
     "url": "https://blog.naver.com/MyBlog.naver",
-    "product": "스파오 베이직 패쪼 SPJVG4TC01 49,900 → 44,910",
-    "productUrl": "https://naver.me/GJZHqxFD",
+    "product": "아브라함문 메리노울 머플러 커플 컬렉션 79,000 → 59,250",
+    "productUrl": "https://naver.me/GsBY8nz3",
     "status": "게시 완료",
     "photos": 5,
-    "views": 0
+    "views": 0,
+    "check": "색상 정상 · 링크 a 1 · 이미지 5 · 태그 15"
    },
    {
     "no": 3,
-    "title": "💧 3.5L 가습기 2만2,400원 | 건조한 날 물 채우는 횟수 비교",
+    "title": "🔥 탄소매트 6만9,000원 | 9단계·15시간 자동차단 확인",
     "url": "https://blog.naver.com/MyBlog.naver",
-    "product": "듀플렉스 무드등 통세척 가습기 3.5L DP-G50UH 36,900 → 22,400",
-    "productUrl": "https://naver.me/GJZHphlT",
+    "product": "한일의료기 EMF 카본 탄소매트 프리즘 109,000 → 69,000",
+    "productUrl": "https://naver.me/FNtVxAa9",
     "status": "게시 완료",
     "photos": 5,
-    "views": 0
+    "views": 0,
+    "check": "색상 정상 · 링크 a 1 · 이미지 5 · 태그 15"
    },
    {
     "no": 4,
-    "title": "💄 립밤 3만7,350원, 11/29까지 앰플 증정 | 컬러부터 확인",
+    "title": "💧 넥크림 2개 3만3,900원 | 오늘 끝나는 1+1 조건",
     "url": "https://blog.naver.com/MyBlog.naver",
-    "product": "더후 에센셜 립 글로우밤 3.3g 45,000 → 37,350",
-    "productUrl": "https://naver.me/GjyjAkxs",
+    "product": "아누아 PDRN 히알루론산 콜라겐 넥크림 60ml 2개 64,000 → 33,900",
+    "productUrl": "https://naver.me/xHEhsJ5D",
     "status": "게시 완료",
     "photos": 5,
-    "views": 0
+    "views": 0,
+    "check": "색상 정상 · 링크 a 1 · 이미지 5 · 태그 16"
    },
    {
     "no": 5,
-    "title": "💍 곽시양 유지애 오늘 결혼 | 6살 차이 1년 교제 타임라인 정리",
+    "title": "🎬 어벤져스 둠스데이 12/16 | 아이맥스 없이 보는 3가지",
     "url": "https://blog.naver.com/MyBlog.naver",
-    "product": "핫이슈 · 소속사 공식 입장 타임라인 (제휴 링크 없음)",
+    "product": "핫이슈(연합뉴스·KBS·이데일리 11/29 보도) — 제휴 링크·대가성 문구 0",
     "productUrl": "",
     "status": "게시 완료",
     "photos": 3,
-    "views": 0
+    "views": 0,
+    "check": "색상 속성 0 · naver.me 0 · 이미지 3 · 태그 15"
    }
   ],
   "drafts": [],
@@ -261,6 +266,11 @@
     "18:15",
     "21:30"
    ]
+  },
+  "engage": {
+   "afterPublishTarget": 15,
+   "completed": 5,
+   "note": "공감·댓글·서로이웃 3종 완료 5곳 (landmark-blog·so_onie·camoyun·zelasmash·ryujr1201) · 나머지는 notes.md '남은 일'에 기록"
   }
  },
  "brand": {
