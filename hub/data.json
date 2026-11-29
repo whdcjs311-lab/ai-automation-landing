@@ -73,7 +73,8 @@
           "category": "남성 데일리룩",
           "url": "https://naver.me/5ho8ComR",
           "productUrl": "https://naver.me/x8k1flJt",
-          "length": "0:10"
+          "length": "0:10",
+          "views20min": 1
         },
         {
           "no": 2,
@@ -82,7 +83,8 @@
           "category": "여성 데일리룩",
           "url": "https://naver.me/FIc7jc9o",
           "productUrl": "https://naver.me/56XWQIdB",
-          "length": "0:10"
+          "length": "0:10",
+          "views20min": 0
         },
         {
           "no": 3,
@@ -91,9 +93,18 @@
           "category": "남성 데일리룩",
           "url": "https://naver.me/FKGLkGgg",
           "productUrl": "https://naver.me/xLNXCaRd",
-          "length": "0:10"
+          "length": "0:10",
+          "views20min": 1
         }
-      ]
+      ],
+      "first20min": {
+        "checkedAt": "2026-11-29 20:08",
+        "knit": 1,
+        "vest": 0,
+        "flightJacket": 1,
+        "contents": 12,
+        "followers": 0
+      }
     },
     "clicks": {
       "shoppingConnect": 25,
@@ -301,6 +312,17 @@
       "completed": 15,
       "note": "공감·댓글·서로이웃 3종 완료 15곳 (오전 5곳 landmark-blog·so_onie·camoyun·zelasmash·ryujr1201 + 11:00~11:21 보충 10곳 na_hyunsil·odukoppa·kiki0468·rlatjgus127f·awc007·drgkdj·dewypick·sta-tio·i-83-love·kimdoubles) · 오늘 하루 누적 25곳(새벽 10 + 발행 후 15)",
       "dailyTotal": 25
+    },
+    "clipsOtherViews": {
+      "luxtie": 4,
+      "balloon": 9,
+      "spaoKnit": 13,
+      "ollizen": 9,
+      "whoau": 14,
+      "dickies": 13,
+      "medicream": 7,
+      "radCord": 50,
+      "pastelPuffer": 6
     }
   },
   "brand": {
