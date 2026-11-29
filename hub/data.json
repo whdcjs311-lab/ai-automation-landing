@@ -1,676 +1,621 @@
 {
-  "meta": {
-    "updated": "2026-11-29",
-    "updatedAt": "2026.11.29 20:05 기준 (10:15 블로그 5건 · 11:00~11:21 품앗이 보충 10곳 · 19:55~19:59 클립 3건 발행 완료)",
-    "source": "scheduled-actions/🎁-매일-오전-10시-체험단-자동-신청-및-추천-보고/notes.md · scheduled-actions/📝-네이버-블로그-매일-5건-자동-발행/notes.md · scheduled-actions/🎬-네이버-클립-매일-3건-자동-발행/notes.md",
-    "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
+ "meta": {
+  "updated": "2026-11-30",
+  "updatedAt": "2026.11.30 04:45 기준 (11/29 실적 · 11/30 새벽 품앗이 10곳)",
+  "source": "scheduled-actions/🧠-새벽-4시-1분-성과-분석-및-트렌드-업그레이드/notes.md · 📝 블로그 · 🎬 클립 · 📺 쇼츠 notes.md",
+  "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
+ },
+ "goal": {
+  "min": 1000000,
+  "max": 10000000,
+  "confirmed": 0,
+  "pendingCash": 0,
+  "pendingGoods": 474800,
+  "note": "월 100만~1,000만 원 목표 · 확정 수익 0원 · 선정 대기 상품 474,800원 · 11/28~29 이틀 연속 제휴 클릭 0"
+ },
+ "channels": [
+  {
+   "name": "네이버 쇼핑 커넥트",
+   "state": "최근 30일 클릭 25 · 주문 0 · 예상 수익 0원 (11/28 집계분)",
+   "value": 0,
+   "valueLabel": "예상 수익",
+   "note": "11/29분 미집계 · 11/28 하루 클릭 0(발행 5건 조회 합계 4회)"
   },
-  "goal": {
-    "min": 1000000,
-    "max": 10000000,
-    "confirmed": 0,
-    "pendingCash": 0,
-    "pendingGoods": 474800,
-    "note": "월 100만~1,000만 원 목표 · 확정 수익 0원 · 선정 대기 상품 474,800원 (11/28 신규 2건 59,900원 추가 · 세스코 현금 10만 원은 미선정 제외)"
+  {
+   "name": "쿠팡 파트너스",
+   "state": "클릭 4 · 구매 0 · 수익 0원 (11.28 기준)",
+   "value": 0,
+   "valueLabel": "확정 수익",
+   "note": "승인 + 누계 1만 원 이상 시 매월 15일 정산"
   },
-  "channels": [
-    {
-      "name": "네이버 쇼핑 커넥트",
-      "state": "최근 30일 클릭 25 · 주문 0 · 예상 수익 0원 (11/27 집계분)",
-      "value": 0,
-      "valueLabel": "예상 수익",
-      "note": "11/28분 미집계(화면 최근 업데이트 11/27) · 11/28 발행 5건 중 3건 당일 조회 0"
-    },
-    {
-      "name": "쿠팡 파트너스",
-      "state": "클릭 4 · 구매 0 · 수익 0원 (11.28 기준)",
-      "value": 0,
-      "valueLabel": "확정 수익",
-      "note": "승인 + 누계 1만 원 이상 시 매월 15일 정산"
-    },
-    {
-      "name": "네이버 브랜드 커넥트",
-      "state": "11건 선정 대기 · 1건 미선정",
-      "value": 474800,
-      "valueLabel": "선정 대기 리워드",
-      "note": "11/30 발표(에이투·엠킨·글로브마크) · 12/1 떼르디 2건 · 12/2 벨카·비더스킨 · 경쟁률 급등(괄사 183/30 · 핸드크림 144/20 · 떼르디 오일 114/30)"
-    },
-    {
-      "name": "무신사 체험단",
-      "state": "21건 응모",
-      "value": 0,
-      "valueLabel": "응모 단계",
-      "note": "발표 12/1~12/3 · 후기 12/4~12/18 · 11/28 사이트 보안 확인(Cloudflare)으로 라이브 조회 실패, 11/26 수집분 기준으로만 확인"
-    },
-    {
-      "name": "네이버 애드포스트",
-      "state": "12/02 신청 점검",
-      "value": 0,
-      "valueLabel": "미개시",
-      "note": "2026-12-02 11:00 신청 가능 여부 확인 예약"
-    }
-  ],
-  "today": {
-    "date": "2026-11-29",
-    "blog": {
-      "target": 5,
-      "published": 5,
-      "pending": 0
-    },
-    "clip": {
-      "target": 3,
-      "published": 3,
-      "pending": 0,
-      "scheduledAt": "19:30",
-      "channel": "https://clip.naver.com/@pickstyle_daily",
-      "publishedAt": "2026-11-29 19:55~19:59 (전체 공개 3건)",
-      "note": "11/28 발행 0건(9개 유지) 이후 첫 정상 실행 · 콘텐츠 9 → 12개 · 4컷 10초 · 한국어 나레이션 4줄 · 쇼핑커넥트 태그 1건씩 · 광고·협찬 ON",
-      "items": [
-        {
-          "no": 1,
-          "product": "마이클로드 남자 하프집업 골지 오버핏 반집업 니트 (7컬러)",
-          "price": "43,800 → 21,900 (50%)",
-          "category": "남성 데일리룩",
-          "url": "https://naver.me/5ho8ComR",
-          "productUrl": "https://naver.me/x8k1flJt",
-          "length": "0:10",
-          "views20min": 1
-        },
-        {
-          "no": 2,
-          "product": "제로스트릿 포레 브이넥 울 베스트 GRAY",
-          "price": "89,000 → 49,000 (44%)",
-          "category": "여성 데일리룩",
-          "url": "https://naver.me/FIc7jc9o",
-          "productUrl": "https://naver.me/56XWQIdB",
-          "length": "0:10",
-          "views20min": 0
-        },
-        {
-          "no": 3,
-          "product": "피팅남 우글 겨울 웰론 항공 패딩 점퍼 90-110",
-          "price": "47,800 → 39,800 (16%)",
-          "category": "남성 데일리룩",
-          "url": "https://naver.me/FKGLkGgg",
-          "productUrl": "https://naver.me/xLNXCaRd",
-          "length": "0:10",
-          "views20min": 1
-        }
-      ],
-      "first20min": {
-        "checkedAt": "2026-11-29 20:08",
-        "knit": 1,
-        "vest": 0,
-        "flightJacket": 1,
-        "contents": 12,
-        "followers": 0
-      }
-    },
-    "clicks": {
-      "shoppingConnect": 25,
-      "coupang": 4,
-      "checkedAt": "2026-11-29 07:05 · 쇼핑커넥트는 11/28 집계분(11/28 클릭 0)"
-    },
-    "posts": [
-      {
-        "no": 1,
-        "title": "🧥 니트 2만5,900원, 63% | 아우터 그대로 이너만 바꾸는 법",
-        "url": "https://blog.naver.com/MyBlog.naver",
-        "product": "시크놈 남자니트 워셔블 오버핏 머슬핏 니트 70,000 → 25,900",
-        "productUrl": "https://naver.me/x2YZnHLp",
-        "status": "게시 완료",
-        "photos": 5,
-        "views": 0,
-        "check": "색상 정상(회색1·빨강2·본문0) · 링크 a 1 · 이미지 5 · 태그 15"
-      },
-      {
-        "no": 2,
-        "title": "🧣 메리노울 머플러 5만9,250원 | 3만원 니트와 뭐가 다른가",
-        "url": "https://blog.naver.com/MyBlog.naver",
-        "product": "아브라함문 메리노울 머플러 커플 컬렉션 79,000 → 59,250",
-        "productUrl": "https://naver.me/GsBY8nz3",
-        "status": "게시 완료",
-        "photos": 5,
-        "views": 0,
-        "check": "색상 정상 · 링크 a 1 · 이미지 5 · 태그 15"
-      },
-      {
-        "no": 3,
-        "title": "🔥 탄소매트 6만9,000원 | 9단계·15시간 자동차단 확인",
-        "url": "https://blog.naver.com/MyBlog.naver",
-        "product": "한일의료기 EMF 카본 탄소매트 프리즘 109,000 → 69,000",
-        "productUrl": "https://naver.me/FNtVxAa9",
-        "status": "게시 완료",
-        "photos": 5,
-        "views": 0,
-        "check": "색상 정상 · 링크 a 1 · 이미지 5 · 태그 15"
-      },
-      {
-        "no": 4,
-        "title": "💧 넥크림 2개 3만3,900원 | 오늘 끝나는 1+1 조건",
-        "url": "https://blog.naver.com/MyBlog.naver",
-        "product": "아누아 PDRN 히알루론산 콜라겐 넥크림 60ml 2개 64,000 → 33,900",
-        "productUrl": "https://naver.me/xHEhsJ5D",
-        "status": "게시 완료",
-        "photos": 5,
-        "views": 0,
-        "check": "색상 정상 · 링크 a 1 · 이미지 5 · 태그 16"
-      },
-      {
-        "no": 5,
-        "title": "🎬 어벤져스 둠스데이 12/16 | 아이맥스 없이 보는 3가지",
-        "url": "https://blog.naver.com/MyBlog.naver",
-        "product": "핫이슈(연합뉴스·KBS·이데일리 11/29 보도) — 제휴 링크·대가성 문구 0",
-        "productUrl": "",
-        "status": "게시 완료",
-        "photos": 3,
-        "views": 0,
-        "check": "색상 속성 0 · naver.me 0 · 이미지 3 · 태그 15"
-      }
-    ],
-    "drafts": [],
-    "clips": [
-      {
-        "title": "스파오 [소프트얀] 립 헨리넥 니트 SPKWG49G02 39,900→35,910",
-        "url": "https://naver.me/xM56I4uN",
-        "productUrl": "https://naver.me/GLhbTIGr",
-        "status": "공개 발행",
-        "length": "0:10"
-      },
-      {
-        "title": "초코클래식 벌룬팬츠 기모 남자니트바지 49,000→37,800",
-        "url": "https://naver.me/Ffs5xksB",
-        "productUrl": "https://naver.me/5ECsIxxe",
-        "status": "공개 발행",
-        "length": "0:10"
-      },
-      {
-        "title": "LUXTIE HOMME 헤비웨이트 맨투맨(기모선택) 23,800→20,800",
-        "url": "https://naver.me/539FnHXB",
-        "productUrl": "https://naver.me/xRgFwtlw",
-        "status": "공개 발행",
-        "length": "0:10"
-      }
-    ],
-    "clipsYesterday": [
-      {
-        "title": "디키즈 남성 인슐레이티드 아이젠하워 누빔 워크 자켓 (루나웨이)",
-        "url": "https://naver.me/xllNfvrK",
-        "views": "7"
-      },
-      {
-        "title": "[후아유] 스티브 와이드 팬츠(브러시드) WHTMG4T51U",
-        "url": "https://naver.me/FSv8rxeW",
-        "views": "14"
-      },
-      {
-        "title": "올리즌 남자 맨투맨 오버핏 남녀공용 기모 긴팔티",
-        "url": "https://naver.me/FORUHSRC",
-        "views": "6"
-      }
-    ],
-    "label": "11/29 (일) 새벽 기준",
-    "perf": {
-      "date": "2026-11-27",
-      "blogViews": 9,
-      "blogLikes": 1,
-      "blogComments": 1,
-      "followers": 18,
-      "aiBriefing": "AI 브리핑 인용 139건 (처음 100 돌파) · 네이버 메이트 기준 충족 여부는 앱에서 확인 필요",
-      "inflow": "(11/27 통계 화면 미확인)",
-      "clipViews": {
-        "후아유 와이드": 14,
-        "디키즈 누빔": 10,
-        "올리즌 맨투맨": 9,
-        "라드 코듀로이(11/25)": 48,
-        "스파오 퍼퍼(11/25)": 6,
-        "메디크림(11/25)": 7,
-        "맨투맨(11/27)": 3,
-        "벌룬팬츠(11/27)": 7,
-        "스파오 헨리넥(11/27)": 4
-      },
-      "note": "11/27 하루 조회 9회(11/26 25회 대비 -64%) · 공감 1·댓글 1 · 이웃 7→18명",
-      "blogYesterday": {
-        "date": "2026-11-28",
-        "views": 6,
-        "likes": 3,
-        "comments": 1,
-        "neighbors": 31,
-        "aiCitations": 153,
-        "note": "이웃 18→31(+13) · AI 브리핑 인용 139→153(+14) · 유입 네이버블로그 PC 83%/모바일 17%"
-      },
-      "postsYesterday": [
-        {
-          "title": "곽시양·유지애 결혼 타임라인",
-          "views": 3
-        },
-        {
-          "title": "더후 립 글로우밤",
-          "views": 1
-        },
-        {
-          "title": "스파오 롱패딩",
-          "views": 0
-        },
-        {
-          "title": "스파오 패쪼",
-          "views": 0
-        },
-        {
-          "title": "듀플렉스 가습기",
-          "views": 0
-        }
-      ],
-      "clipNote": "클립 콘텐츠 9개 유지(신규 0) · 최고 라드 코듀로이 50회"
-    },
-    "shorts": {
-      "channel": "영화회관",
-      "subscribers": 42,
-      "videos": 6,
-      "items": [
-        {
-          "title": "히치하이커가 탄 차의 운전자는 밤에 죽었다 (Detour)",
-          "views": 1100,
-          "retention": "101%",
-          "note": "36초 · 첫 문장 1.67초 · 게시 9시간 29분 · 좋아요 2"
-        },
-        {
-          "title": "존경받던 선생님은 전범이었다 (The Stranger)",
-          "views": 1245,
-          "retention": "25.3%"
-        },
-        {
-          "title": "남편의 장례식에 살인자 셋이 왔다 (Charade)",
-          "views": 1230,
-          "retention": "25.0%"
-        },
-        {
-          "title": "아내가 준비한 건 남편의 장례식이었다 (House on Haunted Hill)",
-          "views": 1133,
-          "retention": "23.0%"
-        },
-        {
-          "title": "여자를 죽인 건 25년 사원, 사형당한 건 애인이었다 (Scarlet Street)",
-          "views": 785,
-          "retention": "16.0%"
-        },
-        {
-          "title": "은행털이범 셋을 부린 건 경찰이었다 (Kansas City Confidential)",
-          "views": 526,
-          "retention": "10.7%",
-          "note": "0:48 · 첫 나레이션 편"
-        }
-      ],
-      "nextPublish": [
-        "12:15",
-        "18:15",
-        "21:30"
-      ]
-    },
-    "engage": {
-      "afterPublishTarget": 15,
-      "completed": 15,
-      "note": "공감·댓글·서로이웃 3종 완료 15곳 (오전 5곳 landmark-blog·so_onie·camoyun·zelasmash·ryujr1201 + 11:00~11:21 보충 10곳 na_hyunsil·odukoppa·kiki0468·rlatjgus127f·awc007·drgkdj·dewypick·sta-tio·i-83-love·kimdoubles) · 오늘 하루 누적 25곳(새벽 10 + 발행 후 15)",
-      "dailyTotal": 25
-    },
-    "clipsOtherViews": {
-      "luxtie": 4,
-      "balloon": 9,
-      "spaoKnit": 13,
-      "ollizen": 9,
-      "whoau": 14,
-      "dickies": 13,
-      "medicream": 7,
-      "radCord": 50,
-      "pastelPuffer": 6
-    }
+  {
+   "name": "네이버 브랜드 커넥트",
+   "state": "11건 선정 대기 · 1건 미선정",
+   "value": 474800,
+   "valueLabel": "선정 대기 리워드",
+   "note": "11/30 모집 시작: 엠킨 카밍 스프레이(131/50)·글로브마크 iOS(14/20) · 괄사 204/30 · 핸드크림 156/20 · 떼르디 오일 136/30"
   },
-  "brand": {
-    "creator": "내 블로그",
-    "appliedAt": "2026-11-26",
-    "announceWindow": "2026-11-30~2026-12-04",
-    "items": [
-      {
-        "id": "sesco",
-        "name": "[세스코] 정보형 파워블로그 운영건",
-        "reward": "현금 100,000원",
-        "cash": 0,
-        "goods": 0,
-        "apply": "6명 / 249명",
-        "announce": "2026-11-26",
-        "submitStart": "2026-11-26",
-        "submitEnd": "2026-12-07",
-        "mission": "블로그 1건 정보성 원고 1,500자 이상 · 사진 10장 · 세스코 링크 삽입 · 3개월 공개 유지",
-        "url": "https://brandconnect.naver.com/campaign",
-        "status": "미선정 (2026-11-26 발표)"
-      },
-      {
-        "id": "incense",
-        "name": "인센스 홀더 브릭스",
-        "reward": "상품 30,000원",
-        "cash": 0,
-        "goods": 30000,
-        "apply": "5명 / 69명",
-        "announce": null,
-        "submitStart": "2026-12-01",
-        "submitEnd": "2026-12-28",
-        "mission": "블로그 1건 · 사진 5~10장 · 6개월 공개 유지 (인센스 스틱 동봉 요청)",
-        "url": "https://brandconnect.naver.com/campaign",
-        "status": "선정 대기"
-      },
-      {
-        "id": "terdi-oil",
-        "name": "[떼르디] 고보습 페이스&바디 오일",
-        "reward": "상품 60,000원",
-        "cash": 0,
-        "goods": 60000,
-        "apply": "30명 / 116명",
-        "announce": "2026-12-01",
-        "submitStart": "2026-12-02",
-        "submitEnd": "2026-12-10",
-        "mission": "블로그 1건 · 6개월 공개 유지 · 지정 키워드 사용",
-        "url": "https://brandconnect.naver.com/campaign",
-        "status": "선정 대기"
-      },
-      {
-        "id": "terdi-gwalsa",
-        "name": "[떼르디&아로망] 괄사&오일 선물 세트",
-        "reward": "상품 150,000원",
-        "cash": 0,
-        "goods": 150000,
-        "apply": "30명 / 186명",
-        "announce": null,
-        "submitStart": "2026-12-02",
-        "submitEnd": "2026-12-10",
-        "mission": "블로그 1건 · 6개월 공개 유지 · 페이스/바디 랜덤 제공",
-        "url": "https://brandconnect.naver.com/campaign",
-        "status": "선정 대기"
-      },
-      {
-        "id": "betterskin",
-        "name": "[잡티/미백] 비더스킨 다크스팟 크림 + 여행용 스킨 키트 4종",
-        "reward": "상품 42,000원",
-        "cash": 0,
-        "goods": 42000,
-        "apply": "20명 / 74명",
-        "announce": null,
-        "submitStart": "2026-12-02",
-        "submitEnd": "2026-12-18",
-        "mission": "블로그 1건 · 선정 시 무료 쿠폰으로 직접 주문(자부담 0원)",
-        "url": "https://brandconnect.naver.com/campaign",
-        "status": "선정 대기"
-      },
-      {
-        "id": "scotch",
-        "name": "[블로그] 스콧해미쉬 클레이모어 모이스처 핸드크림 50ml",
-        "reward": "상품 22,000원",
-        "cash": 0,
-        "goods": 22000,
-        "apply": "20명 / 144명",
-        "announce": null,
-        "submitStart": "2026-12-07",
-        "submitEnd": "2026-12-20",
-        "mission": "블로그 1건 · 200자 이상 · 사진 5장 · 지정 키워드",
-        "url": "https://brandconnect.naver.com/campaign",
-        "status": "선정 대기"
-      },
-      {
-        "id": "popo",
-        "name": "포포래유 수제 포포청 & 포포잼",
-        "reward": "상품 27,000원",
-        "cash": 0,
-        "goods": 27000,
-        "apply": "20명 / 91명",
-        "announce": null,
-        "submitStart": "2026-12-03",
-        "submitEnd": "2026-12-10",
-        "mission": "블로그 1건 · 1,500자 · 사진 10장 · GIF/숏영상 2개 · 필수 키워드·구매링크",
-        "url": "https://brandconnect.naver.com/campaign",
-        "status": "선정 대기"
-      },
-      {
-        "id": "killpaf",
-        "name": "킬파프 무향 모기 에어졸",
-        "reward": "상품 11,900원",
-        "cash": 0,
-        "goods": 11900,
-        "apply": "50명 / 22명",
-        "announce": null,
-        "submitStart": "2026-12-07",
-        "submitEnd": "2026-12-20",
-        "mission": "블로그 1건 · 200자 · 사진 5장 · 해시태그 3회 이상 · 6개월 유지",
-        "url": "https://brandconnect.naver.com/campaign",
-        "status": "선정 대기"
-      },
-      {
-        "id": "aitwo-earphone",
-        "name": "에이투 고음질 유선이어폰 GE5",
-        "reward": "상품 59,900원",
-        "cash": 0,
-        "goods": 59900,
-        "apply": "10명 / 62명",
-        "announce": "2026-11-30",
-        "submitStart": "2026-12-01",
-        "submitEnd": "2026-12-11",
-        "mission": "블로그 1건 필수 + 클립 1건 필수 · 공정위 문구 · 1년 유지",
-        "url": "https://brandconnect.naver.com/campaign",
-        "status": "선정 대기 (11/27 신청)"
-      },
-      {
-        "id": "bellca-powder",
-        "name": "벨카 노세범 헤어 퀵 파우더",
-        "reward": "상품 12,100원",
-        "cash": 0,
-        "goods": 12100,
-        "apply": "5명 / 44명",
-        "announce": "2026-12-02",
-        "submitStart": "2026-12-03",
-        "submitEnd": "2026-12-17",
-        "mission": "블로그 1건 필수(인스타·유튜브 선택) · 쇼핑커넥트 링크 필수 · 6개월 유지 · 3,000자 내외",
-        "url": "https://brandconnect.naver.com/campaign",
-        "status": "선정 대기 (11/27 신청)"
-      },
-      {
-        "id": "globemark-ios",
-        "name": "[글로브마크] 여행 기록 앱 (iOS)",
-        "reward": "상품 29,900원",
-        "cash": 0,
-        "goods": 29900,
-        "apply": "20명 / 11명",
-        "announce": "2026-11-30",
-        "submitStart": null,
-        "submitEnd": null,
-        "mission": "블로그 1건 · 앱 사용 사진 10장 내외 + 앱 경로 영상 첨부 · 앱스토어 별5 평점 캡처",
-        "url": "https://brandconnect.naver.com/campaign",
-        "status": "선정 대기 (11/28 신청)"
-      },
-      {
-        "id": "mkin-spray",
-        "name": "[엠킨] 카밍 스프레이 120ml 블로그 체험단",
-        "reward": "상품 30,000원",
-        "cash": 0,
-        "goods": 30000,
-        "apply": "50명 / 104명",
-        "announce": "2026-11-30",
-        "submitStart": "2026-11-30",
-        "submitEnd": "2026-12-06",
-        "mission": "블로그 1건 · 6개월 공개 유지 · 카카오톡으로 안내되는 필수 키워드 사용",
-        "url": "https://brandconnect.naver.com/campaign",
-        "status": "선정 대기 (11/28 신청)"
-      }
-    ],
-    "resultSummary": "11/26 세스코(현금 10만 원) 미선정 · 나머지 9건 선정 대기(11/30~12/2 발표)",
-    "hold": [
-      {
-        "name": "[블로그] 비움 수분촉촉 가습마스크",
-        "reward": "상품 18,960원",
-        "apply": "25명 / 102명",
-        "deadline": "2026-11-29",
-        "announce": "2026-11-30",
-        "why": "사진 6장 + 10초 영상 필수 — 사용자 승인 대기"
-      },
-      {
-        "name": "[제품+쇼핑커넥트 수익] JW중외제약 파워포맨 프리미엄 블로그",
-        "reward": "상품 29,800원 + 쇼핑커넥트 수익",
-        "apply": "20명 / 42명",
-        "deadline": "2026-11-29",
-        "announce": null,
-        "why": "19세 이상 성인남성 건기식 — 패션 블로그와 타깃 불일치로 보류"
-      }
-    ]
+  {
+   "name": "무신사 체험단",
+   "state": "21건 응모",
+   "value": 0,
+   "valueLabel": "응모 단계",
+   "note": "발표 12/1~12/3 · 후기 12/4~12/18 · 11/28 사이트 보안 확인(Cloudflare)으로 라이브 조회 실패, 11/26 수집분 기준으로만 확인"
   },
-  "musinsa": {
-    "total": 21,
-    "appliedAt": "2026-11-25",
-    "announceRange": "2026-12-01~2026-12-03",
-    "reviewPeriod": "2026-12-04~2026-12-18",
-    "url": "https://www.musinsa.com/preuser",
-    "note": "앱 전용 신청 · 당첨 시 사진 5장 + 200자 후기 (12/4~12/18) · 11/26~11/29 4일 연속 웹 목록 Cloudflare 차단(/preuser), /app/experience/lists는 404 — 당첨·후기 마감은 앱에서만 확인 가능",
-    "items": [
-      {
-        "name": "소닉플로우 미니 드라이기",
-        "announce": "2026-12-01"
-      },
-      {
-        "name": "듀얼아르기닌 플러스 180정",
-        "announce": "2026-12-01"
-      },
-      {
-        "name": "KOIN SEOUL SKELETON WIDE LOW DENIM M",
-        "announce": "2026-12-01"
-      },
-      {
-        "name": "TX203 세미플레어 데님 30",
-        "announce": "2026-12-01"
-      },
-      {
-        "name": "26FW 논페이드 세미 커브드 데님 M",
-        "announce": "2026-12-01"
-      },
-      {
-        "name": "TX304 커브드 배기 벌룬 데님 30",
-        "announce": "2026-12-01"
-      },
-      {
-        "name": "780G 솔리드 크롭 후디집업 M",
-        "announce": "2026-12-01"
-      },
-      {
-        "name": "울 더블버튼 피코트 M",
-        "announce": "2026-12-01"
-      },
-      {
-        "name": "워셔블 케이블 크롭 헨리넥 M",
-        "announce": "2026-12-01"
-      },
-      {
-        "name": "26FW 워셔블 소프트터치 라운드 레이어드 크롭니트 M",
-        "announce": "2026-12-01"
-      },
-      {
-        "name": "FW 워셔블 소프트터치 라운드 크롭니트 M",
-        "announce": "2026-12-01"
-      },
-      {
-        "name": "26FW 골지 헨리넥 크롭티 M",
-        "announce": "2026-12-01"
-      },
-      {
-        "name": "UNIFORM Balance Derby 41.5",
-        "announce": "2026-12-01"
-      },
-      {
-        "name": "아투 모카 260",
-        "announce": "2026-12-02"
-      },
-      {
-        "name": "아투 카멜 260",
-        "announce": "2026-12-02"
-      },
-      {
-        "name": "UKKA NERO 260",
-        "announce": "2026-12-02"
-      },
-      {
-        "name": "UKKA STONE 260",
-        "announce": "2026-12-02"
-      },
-      {
-        "name": "UKKA WOOD 260",
-        "announce": "2026-12-02"
-      },
-      {
-        "name": "FW 오버핏 헤비 앙고라 브이넥 니트 M",
-        "announce": "2026-12-03"
-      },
-      {
-        "name": "퍼펙트 콜라드 그린 진정 장벽크림 80ml",
-        "announce": "2026-12-03"
-      },
-      {
-        "name": "미닉 콜라드 그린 올인원 200ml + 크림",
-        "announce": "2026-12-03"
-      }
-    ]
-  },
-  "tasks": [
-    {
-      "id": "t1",
-      "text": "12/1~12/4 브랜드 커넥트 발표 확인 (에이투 11/30 · 떼르디 12/1 · 벨카 12/2)",
-      "url": "https://brandconnect.naver.com/campaign"
-    },
-    {
-      "id": "t2",
-      "text": "봄비유 5건: 인스타그램 발행 가능하면 현금 1만원형 신청 (모집 5명·신청 0~2명)",
-      "url": "https://brandconnect.naver.com/campaign/search"
-    },
-    {
-      "id": "t3",
-      "text": "무신사 체험단: 웹 목록 차단 → 앱에서 마감 임박 8건 확인·응모",
-      "url": "https://www.musinsa.com/preuser"
-    },
-    {
-      "id": "t4",
-      "text": "무진장 오늘의 미션 응모권 3장 받기 (무신사머니 5만원 40명)",
-      "url": "https://www.musinsa.com/campaign/mujinjangsale/benefit"
-    },
-    {
-      "id": "t5",
-      "text": "리뷰노트 원커넥트 보험 컨설팅 5만P (창원 한정, 11/30 마감) — 가입 여부 확인",
-      "url": "https://www.reviewnote.co.kr/"
-    },
-    {
-      "id": "t6",
-      "text": "정산 계좌: 첫 수익 발생 시 개인 유형 등록 — 정산 계좌 등록 대기 중",
-      "url": "https://brandconnect.naver.com/"
-    }
-  ],
-  "reviewSample": {
-    "product": "스파오 베이직 퍼플리스 집업 SPFZG4TC01",
-    "price": 29900,
-    "sale": 26910,
-    "points": [
-      "도톰한 기모 안감으로 11월 저녁에도 춥지 않음",
-      "어깨선이 자연스러워 니트 위에 겹쳐 입기 편함",
-      "9가지 컬러로 아우터와 톤 맞추기 쉬움"
-    ],
-    "rating": 4.85,
-    "reviewCount": 10363,
-    "good": [
-      "보온성 대비 가벼움",
-      "기장이 골반을 덮어 체형 커버",
-      "세탁 후에도 보풀이 적음"
-    ],
-    "bad": [
-      "신축성이 거의 없어 정사이즈가 안전",
-      "밝은 색은 안감 비침 있음"
-    ]
-  },
-  "settlement": {
-    "accountRegistered": false,
-    "autoSettlement": true,
-    "rule": "전월 1일~말일 구매확정 건 → 매월 22일 수익 확정 → 23일 기준 ①정산 신청 내역 ②계좌 등록 시 정산 진행 → 27일까지 매출증빙 → 익월 15일 지급 (개인 원천세 3.3%)",
-    "blocker": "개인 유형 정산 정보는 \"수익(현금 리워드)이 발생된 이후\"부터 등록 가능 → 현재 등록 버튼은 사업자 경로만 열림. 첫 수익 발생 시 본인 명의 계좌 등록 필요 (정산 계좌 등록 대기 중)",
-    "checkedAt": "2026-11-29 04:25"
+  {
+   "name": "네이버 애드포스트",
+   "state": "12/02 신청 점검",
+   "value": 0,
+   "valueLabel": "미개시",
+   "note": "2026-12-02 11:00 신청 가능 여부 확인 예약"
   }
+ ],
+ "today": {
+  "date": "2026-11-30",
+  "blog": {
+   "target": 5,
+   "published": 0,
+   "pending": 5
+  },
+  "clip": {
+   "target": 3,
+   "published": 3,
+   "pending": 0,
+   "scheduledAt": "19:30",
+   "channel": "https://clip.naver.com/@pickstyle_daily",
+   "publishedAt": "2026-11-29 19:55~19:59 (전체 공개 3건)",
+   "note": "11/28 발행 0건(9개 유지) 이후 첫 정상 실행 · 콘텐츠 9 → 12개 · 4컷 10초 · 한국어 나레이션 4줄 · 쇼핑커넥트 태그 1건씩 · 광고·협찬 ON",
+   "items": [
+    {
+     "no": 1,
+     "product": "마이클로드 남자 하프집업 골지 오버핏 반집업 니트 (7컬러)",
+     "price": "43,800 → 21,900 (50%)",
+     "category": "남성 데일리룩",
+     "url": "https://naver.me/5ho8ComR",
+     "productUrl": "https://naver.me/x8k1flJt",
+     "length": "0:10",
+     "views20min": 1
+    },
+    {
+     "no": 2,
+     "product": "제로스트릿 포레 브이넥 울 베스트 GRAY",
+     "price": "89,000 → 49,000 (44%)",
+     "category": "여성 데일리룩",
+     "url": "https://naver.me/FIc7jc9o",
+     "productUrl": "https://naver.me/56XWQIdB",
+     "length": "0:10",
+     "views20min": 0
+    },
+    {
+     "no": 3,
+     "product": "피팅남 우글 겨울 웰론 항공 패딩 점퍼 90-110",
+     "price": "47,800 → 39,800 (16%)",
+     "category": "남성 데일리룩",
+     "url": "https://naver.me/FKGLkGgg",
+     "productUrl": "https://naver.me/xLNXCaRd",
+     "length": "0:10",
+     "views20min": 1
+    }
+   ],
+   "first20min": {
+    "checkedAt": "2026-11-29 20:08",
+    "knit": 1,
+    "vest": 0,
+    "flightJacket": 1,
+    "contents": 12,
+    "followers": 0
+   }
+  },
+  "clicks": {
+   "shoppingConnect": 25,
+   "coupang": 4,
+   "checkedAt": "2026-11-30 04:20 · 쇼핑커넥트 화면 최근 업데이트 11/28이라 11/29분 미집계 · 쿠팡도 11/29분은 11/30 16시경 반영",
+   "diagnosis": "11/28 하루 클릭 0의 원인은 링크가 아니라 모수: 그날 발행 5건 조회 합계 4회, 유입 55%가 블로그 목록(PostList)에 머묾"
+  },
+  "posts": [],
+  "drafts": [],
+  "clips": [],
+  "clipsYesterday": [
+   {
+    "title": "마이클로드 하프집업 골지 니트 21,900",
+    "url": "https://naver.me/5ho8ComR",
+    "views": "1"
+   },
+   {
+    "title": "제로스트릿 포레 브이넥 울 베스트 49,000",
+    "url": "https://naver.me/FIc7jc9o",
+    "views": "0"
+   },
+   {
+    "title": "피팅남 웰론 항공 패딩 점퍼 39,800",
+    "url": "https://naver.me/FKGLkGgg",
+    "views": "2"
+   }
+  ],
+  "label": "11/30 (월) 새벽 기준",
+  "perf": {
+   "date": "2026-11-29",
+   "blogViews": 23,
+   "blogLikes": 16,
+   "blogComments": 2,
+   "followers": 49,
+   "aiBriefing": "AI 브리핑 인용 167건 (전일 153 → +14) · 네이버 메이트 선정 여부는 앱에서만 확인 가능",
+   "inflow": "PostList 55.6% · 블로그 모바일 22.2% · 블로그검색 모바일 11.1% · PC 5.6% · 블로그검색 PC 5.6% → 검색 유입 첫 발생(16.7%)",
+   "clipViews": {
+    "하프집업 니트(11/29)": 1,
+    "울 베스트(11/29)": 0,
+    "항공 패딩(11/29)": 2,
+    "스파오 헨리넥(11/27)": 13,
+    "디키즈(11/26)": 13,
+    "후아유(11/26)": 14,
+    "라드 코듀로이(11/25)": 52
+   },
+   "note": "11/29 조회 23회(11/28 6회 → +283%) · 공감 16 · 댓글 2 · 이웃 +1(누적 49) · 신규 5건 중 3건만 조회(넥크림 2·둠스데이 4·탄소매트 1)"
+  },
+  "shorts": {
+   "channel": "영화회관",
+   "subscribers": 42,
+   "videos": 9,
+   "items": [
+    {
+     "title": "제 살인을 신고하러 경찰서에 갔다 (D.O.A.)",
+     "views": 1176,
+     "retention": "113%",
+     "effective": 317,
+     "tag": "11/29 12:47 게시 · 유효 317 · 최고 기록"
+    },
+    {
+     "title": "밤새 좀비를 막아낸 남자를 아침에 사람이 쏘았다 (Night of the Living Dead)",
+     "views": 472,
+     "retention": "30%",
+     "effective": 110,
+     "tag": "11/29 18:47 게시 · 유효 110"
+    },
+    {
+     "title": "물에서 걸어 나온 여자, 차 안에서 시신으로 발견됐다 (Carnival of Souls)",
+     "views": 1,
+     "retention": "0%",
+     "effective": 0,
+     "tag": "11/29 21:57 게시 · 유효 0 · 노출 이상"
+    },
+    {
+     "title": "히치하이커가 탄 차의 운전자는 밤에 죽었다 (Detour)",
+     "views": 1151,
+     "retention": "101%",
+     "note": "36초 · 첫 문장 1.67초"
+    },
+    {
+     "title": "존경받던 선생님은 전범이었다 (The Stranger)",
+     "views": 1246,
+     "retention": "25.3%"
+    },
+    {
+     "title": "남편의 장례식에 살인자 셋이 왔다 (Charade)",
+     "views": 1220,
+     "retention": "25.0%"
+    },
+    {
+     "title": "아내가 준비한 건 남편의 장례식이었다 (House on Haunted Hill)",
+     "views": 1263,
+     "retention": "23.0%"
+    },
+    {
+     "title": "여자를 죽인 건 25년 사원, 사형당한 건 애인이었다 (Scarlet Street)",
+     "views": 1209,
+     "retention": "16.0%"
+    },
+    {
+     "title": "은행털이범 셋을 부린 건 경찰이었다 (Kansas City Confidential)",
+     "views": 682,
+     "retention": "10.7%",
+     "note": "0:48 · 첫 나레이션 편"
+    }
+   ],
+   "nextPublish": [
+    "12:15",
+    "18:15",
+    "21:30"
+   ],
+   "channelStats": {
+    "date": "2026-11-28",
+    "views": 7200,
+    "validViews": 1800,
+    "likes": 24,
+    "subsDelta": 0,
+    "stay": 26.0
+   }
+  },
+  "engage": {
+   "afterPublishTarget": 15,
+   "completed": 10,
+   "note": "11/30 새벽 품앗이 10곳: 서이추 신청 9건(wizworld_·todaybombom·maplesonic6·eheh8792·archive_curator·our_inframince·bela__light·audreyhb12·yangmalpunch·dlalog 중 wilkanchoco 거부) · 맞춤 댓글 4곳 · 공감 3곳 · 나머지는 공감/댓글 모듈 없는 뉴스형 스킨",
+   "dailyTotal": 10
+  },
+  "clipsOtherViews": {
+   "luxtie": 4,
+   "balloon": 9,
+   "spaoKnit": 13,
+   "ollizen": 9,
+   "whoau": 14,
+   "dickies": 13,
+   "medicream": 7,
+   "radCord": 52,
+   "pastelPuffer": 7
+  },
+  "postsYesterday": [
+   {
+    "no": 1,
+    "title": "🧥 니트 2만5,900원, 63% | 아우터 그대로 이너만 바꾸는 법",
+    "views": 0
+   },
+   {
+    "no": 2,
+    "title": "🧣 메리노울 머플러 5만9,250원 | 3만원 니트와 뭐가 다른가",
+    "views": 0
+   },
+   {
+    "no": 3,
+    "title": "넥크림(11/29 발행)",
+    "views": 2
+   },
+   {
+    "no": 4,
+    "title": "탄소매트(11/29 발행)",
+    "views": 1
+   },
+   {
+    "no": 5,
+    "title": "어벤져스 둠스데이 (핫이슈)",
+    "views": 4
+   }
+  ]
+ },
+ "brand": {
+  "creator": "내 블로그",
+  "appliedAt": "2026-11-26",
+  "announceWindow": "2026-11-30~2026-12-04",
+  "items": [
+   {
+    "id": "sesco",
+    "name": "[세스코] 정보형 파워블로그 운영건",
+    "reward": "현금 100,000원",
+    "cash": 0,
+    "goods": 0,
+    "apply": "6명 / 249명",
+    "announce": "2026-11-26",
+    "submitStart": "2026-11-26",
+    "submitEnd": "2026-12-07",
+    "mission": "블로그 1건 정보성 원고 1,500자 이상 · 사진 10장 · 세스코 링크 삽입 · 3개월 공개 유지",
+    "url": "https://brandconnect.naver.com/campaign",
+    "status": "미선정 (2026-11-26 발표)"
+   },
+   {
+    "id": "incense",
+    "name": "인센스 홀더 브릭스",
+    "reward": "상품 30,000원",
+    "cash": 0,
+    "goods": 30000,
+    "apply": "5명 / 69명",
+    "announce": null,
+    "submitStart": "2026-12-01",
+    "submitEnd": "2026-12-28",
+    "mission": "블로그 1건 · 사진 5~10장 · 6개월 공개 유지 (인센스 스틱 동봉 요청)",
+    "url": "https://brandconnect.naver.com/campaign",
+    "status": "선정 대기"
+   },
+   {
+    "id": "terdi-oil",
+    "name": "[떼르디] 고보습 페이스&바디 오일",
+    "reward": "상품 60,000원",
+    "cash": 0,
+    "goods": 60000,
+    "apply": "30명 / 116명",
+    "announce": "2026-12-01",
+    "submitStart": "2026-12-02",
+    "submitEnd": "2026-12-10",
+    "mission": "블로그 1건 · 6개월 공개 유지 · 지정 키워드 사용",
+    "url": "https://brandconnect.naver.com/campaign",
+    "status": "선정 대기"
+   },
+   {
+    "id": "terdi-gwalsa",
+    "name": "[떼르디&아로망] 괄사&오일 선물 세트",
+    "reward": "상품 150,000원",
+    "cash": 0,
+    "goods": 150000,
+    "apply": "30명 / 186명",
+    "announce": null,
+    "submitStart": "2026-12-02",
+    "submitEnd": "2026-12-10",
+    "mission": "블로그 1건 · 6개월 공개 유지 · 페이스/바디 랜덤 제공",
+    "url": "https://brandconnect.naver.com/campaign",
+    "status": "선정 대기"
+   },
+   {
+    "id": "betterskin",
+    "name": "[잡티/미백] 비더스킨 다크스팟 크림 + 여행용 스킨 키트 4종",
+    "reward": "상품 42,000원",
+    "cash": 0,
+    "goods": 42000,
+    "apply": "20명 / 74명",
+    "announce": null,
+    "submitStart": "2026-12-02",
+    "submitEnd": "2026-12-18",
+    "mission": "블로그 1건 · 선정 시 무료 쿠폰으로 직접 주문(자부담 0원)",
+    "url": "https://brandconnect.naver.com/campaign",
+    "status": "선정 대기"
+   },
+   {
+    "id": "scotch",
+    "name": "[블로그] 스콧해미쉬 클레이모어 모이스처 핸드크림 50ml",
+    "reward": "상품 22,000원",
+    "cash": 0,
+    "goods": 22000,
+    "apply": "20명 / 144명",
+    "announce": null,
+    "submitStart": "2026-12-07",
+    "submitEnd": "2026-12-20",
+    "mission": "블로그 1건 · 200자 이상 · 사진 5장 · 지정 키워드",
+    "url": "https://brandconnect.naver.com/campaign",
+    "status": "선정 대기"
+   },
+   {
+    "id": "popo",
+    "name": "포포래유 수제 포포청 & 포포잼",
+    "reward": "상품 27,000원",
+    "cash": 0,
+    "goods": 27000,
+    "apply": "20명 / 91명",
+    "announce": null,
+    "submitStart": "2026-12-03",
+    "submitEnd": "2026-12-10",
+    "mission": "블로그 1건 · 1,500자 · 사진 10장 · GIF/숏영상 2개 · 필수 키워드·구매링크",
+    "url": "https://brandconnect.naver.com/campaign",
+    "status": "선정 대기"
+   },
+   {
+    "id": "killpaf",
+    "name": "킬파프 무향 모기 에어졸",
+    "reward": "상품 11,900원",
+    "cash": 0,
+    "goods": 11900,
+    "apply": "50명 / 22명",
+    "announce": null,
+    "submitStart": "2026-12-07",
+    "submitEnd": "2026-12-20",
+    "mission": "블로그 1건 · 200자 · 사진 5장 · 해시태그 3회 이상 · 6개월 유지",
+    "url": "https://brandconnect.naver.com/campaign",
+    "status": "선정 대기"
+   },
+   {
+    "id": "aitwo-earphone",
+    "name": "에이투 고음질 유선이어폰 GE5",
+    "reward": "상품 59,900원",
+    "cash": 0,
+    "goods": 59900,
+    "apply": "10명 / 62명",
+    "announce": "2026-11-30",
+    "submitStart": "2026-12-01",
+    "submitEnd": "2026-12-11",
+    "mission": "블로그 1건 필수 + 클립 1건 필수 · 공정위 문구 · 1년 유지",
+    "url": "https://brandconnect.naver.com/campaign",
+    "status": "선정 대기 (11/27 신청)"
+   },
+   {
+    "id": "bellca-powder",
+    "name": "벨카 노세범 헤어 퀵 파우더",
+    "reward": "상품 12,100원",
+    "cash": 0,
+    "goods": 12100,
+    "apply": "5명 / 44명",
+    "announce": "2026-12-02",
+    "submitStart": "2026-12-03",
+    "submitEnd": "2026-12-17",
+    "mission": "블로그 1건 필수(인스타·유튜브 선택) · 쇼핑커넥트 링크 필수 · 6개월 유지 · 3,000자 내외",
+    "url": "https://brandconnect.naver.com/campaign",
+    "status": "선정 대기 (11/27 신청)"
+   },
+   {
+    "id": "globemark-ios",
+    "name": "[글로브마크] 여행 기록 앱 (iOS)",
+    "reward": "상품 29,900원",
+    "cash": 0,
+    "goods": 29900,
+    "apply": "20명 / 11명",
+    "announce": "2026-11-30",
+    "submitStart": null,
+    "submitEnd": null,
+    "mission": "블로그 1건 · 앱 사용 사진 10장 내외 + 앱 경로 영상 첨부 · 앱스토어 별5 평점 캡처",
+    "url": "https://brandconnect.naver.com/campaign",
+    "status": "선정 대기 (11/28 신청)"
+   },
+   {
+    "id": "mkin-spray",
+    "name": "[엠킨] 카밍 스프레이 120ml 블로그 체험단",
+    "reward": "상품 30,000원",
+    "cash": 0,
+    "goods": 30000,
+    "apply": "50명 / 104명",
+    "announce": "2026-11-30",
+    "submitStart": "2026-11-30",
+    "submitEnd": "2026-12-06",
+    "mission": "블로그 1건 · 6개월 공개 유지 · 카카오톡으로 안내되는 필수 키워드 사용",
+    "url": "https://brandconnect.naver.com/campaign",
+    "status": "선정 대기 (11/28 신청)"
+   }
+  ],
+  "resultSummary": "11/26 세스코(현금 10만 원) 미선정 · 나머지 9건 선정 대기(11/30~12/2 발표)",
+  "hold": [
+   {
+    "name": "[블로그] 비움 수분촉촉 가습마스크",
+    "reward": "상품 18,960원",
+    "apply": "25명 / 102명",
+    "deadline": "2026-11-29",
+    "announce": "2026-11-30",
+    "why": "사진 6장 + 10초 영상 필수 — 사용자 승인 대기"
+   },
+   {
+    "name": "[제품+쇼핑커넥트 수익] JW중외제약 파워포맨 프리미엄 블로그",
+    "reward": "상품 29,800원 + 쇼핑커넥트 수익",
+    "apply": "20명 / 42명",
+    "deadline": "2026-11-29",
+    "announce": null,
+    "why": "19세 이상 성인남성 건기식 — 패션 블로그와 타깃 불일치로 보류"
+   }
+  ]
+ },
+ "musinsa": {
+  "total": 21,
+  "appliedAt": "2026-11-25",
+  "announceRange": "2026-12-01~2026-12-03",
+  "reviewPeriod": "2026-12-04~2026-12-18",
+  "url": "https://www.musinsa.com/preuser",
+  "note": "앱 전용 신청 · 당첨 시 사진 5장 + 200자 후기 (12/4~12/18) · 11/26~11/29 4일 연속 웹 목록 Cloudflare 차단(/preuser), /app/experience/lists는 404 — 당첨·후기 마감은 앱에서만 확인 가능",
+  "items": [
+   {
+    "name": "소닉플로우 미니 드라이기",
+    "announce": "2026-12-01"
+   },
+   {
+    "name": "듀얼아르기닌 플러스 180정",
+    "announce": "2026-12-01"
+   },
+   {
+    "name": "KOIN SEOUL SKELETON WIDE LOW DENIM M",
+    "announce": "2026-12-01"
+   },
+   {
+    "name": "TX203 세미플레어 데님 30",
+    "announce": "2026-12-01"
+   },
+   {
+    "name": "26FW 논페이드 세미 커브드 데님 M",
+    "announce": "2026-12-01"
+   },
+   {
+    "name": "TX304 커브드 배기 벌룬 데님 30",
+    "announce": "2026-12-01"
+   },
+   {
+    "name": "780G 솔리드 크롭 후디집업 M",
+    "announce": "2026-12-01"
+   },
+   {
+    "name": "울 더블버튼 피코트 M",
+    "announce": "2026-12-01"
+   },
+   {
+    "name": "워셔블 케이블 크롭 헨리넥 M",
+    "announce": "2026-12-01"
+   },
+   {
+    "name": "26FW 워셔블 소프트터치 라운드 레이어드 크롭니트 M",
+    "announce": "2026-12-01"
+   },
+   {
+    "name": "FW 워셔블 소프트터치 라운드 크롭니트 M",
+    "announce": "2026-12-01"
+   },
+   {
+    "name": "26FW 골지 헨리넥 크롭티 M",
+    "announce": "2026-12-01"
+   },
+   {
+    "name": "UNIFORM Balance Derby 41.5",
+    "announce": "2026-12-01"
+   },
+   {
+    "name": "아투 모카 260",
+    "announce": "2026-12-02"
+   },
+   {
+    "name": "아투 카멜 260",
+    "announce": "2026-12-02"
+   },
+   {
+    "name": "UKKA NERO 260",
+    "announce": "2026-12-02"
+   },
+   {
+    "name": "UKKA STONE 260",
+    "announce": "2026-12-02"
+   },
+   {
+    "name": "UKKA WOOD 260",
+    "announce": "2026-12-02"
+   },
+   {
+    "name": "FW 오버핏 헤비 앙고라 브이넥 니트 M",
+    "announce": "2026-12-03"
+   },
+   {
+    "name": "퍼펙트 콜라드 그린 진정 장벽크림 80ml",
+    "announce": "2026-12-03"
+   },
+   {
+    "name": "미닉 콜라드 그린 올인원 200ml + 크림",
+    "announce": "2026-12-03"
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "text": "12/1~12/4 브랜드 커넥트 발표 확인 (에이투 11/30 · 떼르디 12/1 · 벨카 12/2)",
+   "url": "https://brandconnect.naver.com/campaign"
+  },
+  {
+   "id": "t2",
+   "text": "봄비유 5건: 인스타그램 발행 가능하면 현금 1만원형 신청 (모집 5명·신청 0~2명)",
+   "url": "https://brandconnect.naver.com/campaign/search"
+  },
+  {
+   "id": "t3",
+   "text": "무신사 체험단: 웹 목록 차단 → 앱에서 마감 임박 8건 확인·응모",
+   "url": "https://www.musinsa.com/preuser"
+  },
+  {
+   "id": "t4",
+   "text": "무진장 오늘의 미션 응모권 3장 받기 (무신사머니 5만원 40명)",
+   "url": "https://www.musinsa.com/campaign/mujinjangsale/benefit"
+  },
+  {
+   "id": "t5",
+   "text": "리뷰노트 원커넥트 보험 컨설팅 5만P (창원 한정, 11/30 마감) — 가입 여부 확인",
+   "url": "https://www.reviewnote.co.kr/"
+  },
+  {
+   "id": "t6",
+   "text": "정산 계좌: 첫 수익 발생 시 개인 유형 등록 — 정산 계좌 등록 대기 중",
+   "url": "https://brandconnect.naver.com/"
+  }
+ ],
+ "reviewSample": {
+  "product": "스파오 베이직 퍼플리스 집업 SPFZG4TC01",
+  "price": 29900,
+  "sale": 26910,
+  "points": [
+   "도톰한 기모 안감으로 11월 저녁에도 춥지 않음",
+   "어깨선이 자연스러워 니트 위에 겹쳐 입기 편함",
+   "9가지 컬러로 아우터와 톤 맞추기 쉬움"
+  ],
+  "rating": 4.85,
+  "reviewCount": 10363,
+  "good": [
+   "보온성 대비 가벼움",
+   "기장이 골반을 덮어 체형 커버",
+   "세탁 후에도 보풀이 적음"
+  ],
+  "bad": [
+   "신축성이 거의 없어 정사이즈가 안전",
+   "밝은 색은 안감 비침 있음"
+  ]
+ },
+ "settlement": {
+  "accountRegistered": false,
+  "autoSettlement": true,
+  "rule": "전월 1일~말일 구매확정 건 → 매월 22일 수익 확정 → 23일 기준 ①정산 신청 내역 ②계좌 등록 시 정산 진행 → 27일까지 매출증빙 → 익월 15일 지급 (개인 원천세 3.3%)",
+  "blocker": "개인 유형 정산 정보는 \"수익(현금 리워드)이 발생된 이후\"부터 등록 가능 → 현재 등록 버튼은 사업자 경로만 열림. 첫 수익 발생 시 본인 명의 계좌 등록 필요 (정산 계좌 등록 대기 중)",
+  "checkedAt": "2026-11-29 04:25"
+ }
 }
