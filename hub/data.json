@@ -59,12 +59,12 @@
   },
   "clip": {
    "target": 3,
-   "published": 3,
-   "pending": 0,
+   "published": 0,
+   "pending": 3,
    "scheduledAt": "19:30",
    "channel": "https://clip.naver.com/@pickstyle_daily",
    "publishedAt": "2026-11-29 19:55~19:59 (전체 공개 3건)",
-   "note": "11/28 발행 0건(9개 유지) 이후 첫 정상 실행 · 콘텐츠 9 → 12개 · 4컷 10초 · 한국어 나레이션 4줄 · 쇼핑커넥트 태그 1건씩 · 광고·협찬 ON",
+   "note": "11/30 19:30 발행 예정 · 11/29 3건(콘텐츠 9→12)은 어제 목록에 기록",
    "items": [
     {
      "no": 1,
