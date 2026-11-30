@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-11-30",
-  "updatedAt": "2026.11.30 19:45 기준 (11/30 블로그 5건 + 클립 3건 발행 완료 · 콘텐츠 15)",
+  "updatedAt": "2026.11.30 23:20 기준 (11/30 3편 발행 완료 · 콘텐츠 16)",
   "source": "scheduled-actions/🧠-새벽-4시-1분-성과-분석-및-트렌드-업그레이드/notes.md · 📝 블로그 · 🎬 클립 · 📺 쇼츠 notes.md",
   "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
  },
@@ -219,39 +219,59 @@
   },
   "shorts": {
    "channel": "영화회관",
-   "subscribers": 42,
-   "videos": 9,
+   "subscribers": 44,
+   "videos": 13,
    "items": [
     {
-     "title": "제 살인을 신고하러 경찰서에 갔다 (D.O.A.)",
-     "views": 1176,
-     "retention": "113%",
-     "effective": 317,
-     "tag": "11/29 12:47 게시 · 유효 317 · 최고 기록"
+     "title": "그 화분이 직원을 먹었다 (The Little Shop of Horrors)",
+     "views": 1,
+     "retention": "—",
+     "effective": 0,
+     "tag": "11/30 22:52 게시 · 36초 · 나레이션 38%"
     },
     {
-     "title": "밤새 좀비를 막아낸 남자를 아침에 사람이 쏘았다 (Night of the Living Dead)",
-     "views": 472,
-     "retention": "30%",
-     "effective": 110,
-     "tag": "11/29 18:47 게시 · 유효 110"
+     "title": "딸을 잃은 집에 간 며느리 (Dementia 13)",
+     "views": 911,
+     "retention": "46%",
+     "effective": 791,
+     "tag": "11/30 18:50 게시 · 유효 791(87%) · 계속 시청 62.6% · 역대 최고 지속"
+    },
+    {
+     "title": "혼자 살아남았는데, 그들은 나를 괴물이라 불렀다 (The Last Man on Earth)",
+     "views": 397,
+     "retention": "32%",
+     "effective": 88,
+     "tag": "11/30 12:44 게시 · 유효 88(22%) · 계속 시청 16.2% · 노출 저조"
     },
     {
      "title": "물에서 걸어 나온 여자, 차 안에서 시신으로 발견됐다 (Carnival of Souls)",
-     "views": 1,
-     "retention": "0%",
-     "effective": 0,
-     "tag": "11/29 21:57 게시 · 유효 0 · 노출 이상"
+     "views": 630,
+     "retention": "32%",
+     "effective": 324,
+     "tag": "11/29 21:57 게시 · 24시간 판정 유효 324(51%) · 노출 정상"
+    },
+    {
+     "title": "밤새 좀비를 막아낸 남자를 아침에 사람이 쏘았다 (Night of the Living Dead)",
+     "views": 627,
+     "retention": "30%",
+     "effective": 110,
+     "tag": "11/29 18:47 게시 · 계속 시청 22.9%"
+    },
+    {
+     "title": "제 살인을 신고하러 경찰서에 갔다 (D.O.A.)",
+     "views": 1188,
+     "retention": "113%",
+     "effective": 317,
+     "tag": "11/29 12:47 게시 · 유효 317"
     },
     {
      "title": "히치하이커가 탄 차의 운전자는 밤에 죽었다 (Detour)",
      "views": 1151,
-     "retention": "101%",
-     "note": "36초 · 첫 문장 1.67초"
+     "retention": "101%"
     },
     {
      "title": "존경받던 선생님은 전범이었다 (The Stranger)",
-     "views": 1246,
+     "views": 1252,
      "retention": "25.3%"
     },
     {
@@ -270,8 +290,8 @@
      "retention": "16.0%"
     },
     {
-     "title": "은행털이범 셋을 부린 건 경찰이었다 (Kansas City Confidential)",
-     "views": 682,
+     "title": "은행털이범 셋을 부린 경찰이었다 (Kansas City Confidential)",
+     "views": 683,
      "retention": "10.7%",
      "note": "0:48 · 첫 나레이션 편"
     }
@@ -282,12 +302,13 @@
     "21:30"
    ],
    "channelStats": {
-    "date": "2026-11-28",
-    "views": 7200,
-    "validViews": 1800,
-    "likes": 24,
-    "subsDelta": 0,
-    "stay": 26.0
+    "date": "2026-11-30",
+    "views": 8800,
+    "validViews": 2200,
+    "likes": 34,
+    "subsDelta": 1,
+    "stay": 25.9,
+    "note": "28일 집계(11/30 23:20 조회): 조회 8.8천 · 유효 2.2천 · 좋아요 34 · 구독자 순증 +1 · 계속 시청 25.9%"
    }
   },
   "engage": {
