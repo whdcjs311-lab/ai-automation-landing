@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-01",
-  "updatedAt": "2026.12.01 04:15 기준 (11/30 전 채널 마감 집계 · 11/30 쇼츠 3편 6시간 재측정)",
+  "updatedAt": "2026.12.01 04:20 기준 (11/30 전 채널 마감 · 새벽 품앗이 10곳 완료)",
   "source": "scheduled-actions/🧠-새벽-4시-1분-성과-분석-및-트렌드-업그레이드/notes.md · 📝 블로그 · 🎬 클립 · 📺 쇼츠 notes.md",
   "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
  },
@@ -217,9 +217,9 @@
   },
   "engage": {
    "afterPublishTarget": 15,
-   "completed": 0,
-   "dailyTotal": 0,
-   "note": "12/01 새벽 품앗이 진행 전"
+   "completed": 10,
+   "dailyTotal": 10,
+   "note": "12/01 새벽 품앗이 10곳 · 서로이웃 신청 10건 완료 · 댓글 3건(woduf9312·connectingthedots_26·bee_worker) · 04:06~04:14"
   },
   "clipsOtherViews": {
    "luxtie": 4,
@@ -263,10 +263,21 @@
    }
   ],
   "barter": {
-   "done": 0,
+   "done": 10,
    "target": 10,
-   "note": "12/01 새벽 품앗이 진행 전",
-   "doneList": []
+   "note": "12/01 새벽: 서로이웃 신청 10건 완료(댓글 3) · 누적 제외목록 필터 후 SearchList API 39곳에서 선별",
+   "doneList": [
+    "woduf9312",
+    "connectingthedots_26",
+    "bee_worker",
+    "skiyanolza",
+    "0silver_b",
+    "ysctk1015",
+    "1day2day365day",
+    "nu-ing",
+    "yom2yoon",
+    "wwws2"
+   ]
   }
  },
  "brand": {
