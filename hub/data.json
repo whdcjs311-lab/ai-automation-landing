@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-11-30",
-  "updatedAt": "2026.11.30 10:00 기준 (11/30 체험단 1건 신규 신청 · 발표 변동 없음)",
+  "updatedAt": "2026.11.30 11:55 기준 (11/30 블로그 5건 발행 완료 · 커넥트 4건 + 핫이슈 1건)",
   "source": "scheduled-actions/🧠-새벽-4시-1분-성과-분석-및-트렌드-업그레이드/notes.md · 📝 블로그 · 🎬 클립 · 📺 쇼츠 notes.md",
   "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
  },
@@ -54,8 +54,10 @@
   "date": "2026-11-30",
   "blog": {
    "target": 5,
-   "published": 0,
-   "pending": 5
+   "published": 5,
+   "pending": 0,
+   "publishedAt": "2026-11-30 10:35~11:10 (전체공개 5건)",
+   "note": "쇼핑 커넥트 4건 + 애드포스트용 핫이슈 1건 · 발행본 HTML 5대 검수 완료"
   },
   "clip": {
    "target": 3,
@@ -112,7 +114,53 @@
    "checkedAt": "2026-11-30 04:20 · 쇼핑커넥트 화면 최근 업데이트 11/28이라 11/29분 미집계 · 쿠팡도 11/29분은 11/30 16시경 반영",
    "diagnosis": "11/28 하루 클릭 0의 원인은 링크가 아니라 모수: 그날 발행 5건 조회 합계 4회, 유입 55%가 블로그 목록(PostList)에 머묾"
   },
-  "posts": [],
+  "posts": [
+   {
+    "no": 1,
+    "title": "남자 항공 패딩 3만9,800원 | 무진장 12/2 전 사이즈 90~110",
+    "url": "https://blog.naver.com/MyBlog.naver",
+    "product": "피팅남 우글 겨울 웰론 항공 패딩 점퍼 90-110",
+    "price": "47,800 → 39,800 (16%)",
+    "affiliate": "https://naver.me/xLNXCaRd",
+    "check": "링크 a태그 · 색상 1+2 · 사진 5장 · 2,441자 · 태그 15"
+   },
+   {
+    "no": 2,
+    "title": "디키즈 워크자켓 8만9,000원 | 누빔 아우터, 어깨부터 보세요",
+    "url": "https://blog.naver.com/MyBlog.naver",
+    "product": "디키즈 인슐레이티드 아이젠하워 누빔 워크 자켓",
+    "price": "129,000 → 89,000 (31%)",
+    "affiliate": "https://naver.me/FvTqvneP",
+    "check": "링크 a태그 · 색상 1+2 · 사진 5장 · 2,141자 · 태그 15"
+   },
+   {
+    "no": 3,
+    "title": "하프집업 니트 2만1,900원 | 셔츠 대신 50% 할인 이너",
+    "url": "https://blog.naver.com/MyBlog.naver",
+    "product": "마이클로드 남자 하프집업 골지 니트",
+    "price": "43,800 → 21,900 (50%)",
+    "affiliate": "https://naver.me/x8k1flJt",
+    "check": "링크 a태그 · 색상 1+2 · 사진 5장 · 2,043자 · 태그 15"
+   },
+   {
+    "no": 4,
+    "title": "온풍기 6만3,900원 | 사무실 책상 아래, 오늘 밤 세일 끝",
+    "url": "https://blog.naver.com/MyBlog.naver",
+    "product": "한일 온풍기 미니 PTC 26년 신제품",
+    "price": "89,000 → 63,900 (28%)",
+    "affiliate": "https://naver.me/50BPtSNx",
+    "check": "링크 a태그 · 색상 1+2 · 사진 5장 · 2,021자 · 태그 15"
+   },
+   {
+    "no": 5,
+    "title": "갓세븐 마크 결혼 발표 | 11월 30일 새벽 손편지 전문",
+    "url": "https://blog.naver.com/MyBlog.naver",
+    "product": "핫이슈(제휴 링크·대가성 문구 0)",
+    "price": "-",
+    "affiliate": "",
+    "check": "색상 0 · naver.me 0 · 도표 3장 · 2,011자 · 태그 15"
+   }
+  ],
   "drafts": [],
   "clips": [],
   "clipsYesterday": [
@@ -268,7 +316,24 @@
     "title": "어벤져스 둠스데이 (핫이슈)",
     "views": 4
    }
-  ]
+  ],
+  "barter": {
+   "done": 10,
+   "target": 15,
+   "note": "서로이웃 신청 10곳 완료 · 공감·댓글은 밤 10시 품앗이로 이월",
+   "doneList": [
+    "enenwld",
+    "gongrecord",
+    "30shobbylife",
+    "wlgp716",
+    "ouo2366",
+    "mindend",
+    "hadiho1110",
+    "jhy0104522",
+    "xhvl21",
+    "white_cat81"
+   ]
+  }
  },
  "brand": {
   "creator": "내 블로그",
