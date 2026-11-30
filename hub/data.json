@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-11-30",
-  "updatedAt": "2026.11.30 23:20 기준 (11/30 3편 발행 완료 · 콘텐츠 16)",
+  "updated": "2026-12-01",
+  "updatedAt": "2026.12.01 04:15 기준 (11/30 전 채널 마감 집계 · 11/30 쇼츠 3편 6시간 재측정)",
   "source": "scheduled-actions/🧠-새벽-4시-1분-성과-분석-및-트렌드-업그레이드/notes.md · 📝 블로그 · 🎬 클립 · 📺 쇼츠 notes.md",
   "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
  },
@@ -51,171 +51,71 @@
   }
  ],
  "today": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "blog": {
    "target": 5,
-   "published": 5,
-   "pending": 0,
-   "publishedAt": "2026-11-30 10:35~11:10 (전체공개 5건)",
-   "note": "쇼핑 커넥트 4건 + 애드포스트용 핫이슈 1건 · 발행본 HTML 5대 검수 완료"
+   "published": 0,
+   "pending": 5,
+   "note": "10:15 발행 예정 · 11/30 신규 5건 조회 합계 3회(하프집업 2·항공패딩 1)로 쇼핑글 노출 부진 → 오늘은 핫이슈 글을 1번으로 먼저 발행"
   },
   "clip": {
    "target": 3,
-   "published": 3,
-   "pending": 0,
+   "published": 0,
+   "pending": 3,
    "scheduledAt": "19:30",
    "channel": "https://clip.naver.com/@pickstyle_daily",
-   "publishedAt": "2026-11-30 19:43~19:45 (전체 공개 3건)",
-   "note": "12월 첫 주 아이템 3축(그레이 니트 셋업·하찌 니트·페이크퍼 목도리) · 콘텐츠 12→15",
-   "items": [
-    {
-     "no": 1,
-     "product": "엔모 투웨이 집업 니트 밴딩 팬츠 세트 4col (제이플로우)",
-     "price": "31,000 → 27,900 (10%)",
-     "category": "여성 데일리룩",
-     "url": "https://naver.me/xEXcxAzA",
-     "productUrl": "https://naver.me/xVRqBsgu",
-     "length": "0:10",
-     "views20min": 1
-    },
-    {
-     "no": 2,
-     "product": "남자 오버핏 투웨이 니트 집업 하찌 (블루트)",
-     "price": "34,800 → 32,800 (5%)",
-     "category": "남성 데일리룩",
-     "url": "https://naver.me/xfbP5kEz",
-     "productUrl": "https://naver.me/Gjyr64or",
-     "length": "0:10",
-     "views20min": 0
-    },
-    {
-     "no": 3,
-     "product": "[헬레네made] 리얼느낌 밍크목도리 페이크퍼",
-     "price": "29,800 → 25,800 (13%)",
-     "category": "여성 데일리룩",
-     "url": "https://naver.me/FwGL7Axa",
-     "productUrl": "https://naver.me/IDkjFS5R",
-     "length": "0:10",
-     "views20min": 1
-    }
-   ],
-   "first20min": {
-    "checkedAt": "2026-11-30 20:03",
-    "knitSet": 1,
-    "hachiKnit": 0,
-    "furMuffler": 1,
-    "contents": 15,
-    "followers": 0,
-    "note": "발행 후 18~20분 · 48시간 룰(12/2)로 판정"
-   }
+   "note": "19:30 발행 예정 · 11/30 3건 8시간 조회 1·0·1(합계 2) · 콘텐츠 15개",
+   "items": [],
+   "first20min": null
   },
   "clicks": {
-   "shoppingConnect": 25,
+   "shoppingConnect": 31,
    "coupang": 4,
-   "checkedAt": "2026-11-30 04:20 · 쇼핑커넥트 화면 최근 업데이트 11/28이라 11/29분 미집계 · 쿠팡도 11/29분은 11/30 16시경 반영",
-   "diagnosis": "11/28 하루 클릭 0의 원인은 링크가 아니라 모수: 그날 발행 5건 조회 합계 4회, 유입 55%가 블로그 목록(PostList)에 머묾"
+   "checkedAt": "2026-11-30 19:02 · 쇼핑커넥트 화면 최근 업데이트 11/29(11/30분 미집계) · 쿠팡 11/30분은 12/01 16시경 반영",
+   "diagnosis": "11/30 발행 5건 조회 합계 3회 → 클릭이 날 모수가 없음. 11/30 조회 1위는 11/29 핫이슈 글(둠스데이 6회) — 검색 유입은 핫이슈 글에서만 발생"
   },
-  "posts": [
-   {
-    "no": 1,
-    "title": "남자 항공 패딩 3만9,800원 | 무진장 12/2 전 사이즈 90~110",
-    "url": "https://blog.naver.com/MyBlog.naver",
-    "product": "피팅남 우글 겨울 웰론 항공 패딩 점퍼 90-110",
-    "price": "47,800 → 39,800 (16%)",
-    "affiliate": "https://naver.me/xLNXCaRd",
-    "check": "링크 a태그 · 색상 1+2 · 사진 5장 · 2,441자 · 태그 15"
-   },
-   {
-    "no": 2,
-    "title": "디키즈 워크자켓 8만9,000원 | 누빔 아우터, 어깨부터 보세요",
-    "url": "https://blog.naver.com/MyBlog.naver",
-    "product": "디키즈 인슐레이티드 아이젠하워 누빔 워크 자켓",
-    "price": "129,000 → 89,000 (31%)",
-    "affiliate": "https://naver.me/FvTqvneP",
-    "check": "링크 a태그 · 색상 1+2 · 사진 5장 · 2,141자 · 태그 15"
-   },
-   {
-    "no": 3,
-    "title": "하프집업 니트 2만1,900원 | 셔츠 대신 50% 할인 이너",
-    "url": "https://blog.naver.com/MyBlog.naver",
-    "product": "마이클로드 남자 하프집업 골지 니트",
-    "price": "43,800 → 21,900 (50%)",
-    "affiliate": "https://naver.me/x8k1flJt",
-    "check": "링크 a태그 · 색상 1+2 · 사진 5장 · 2,043자 · 태그 15"
-   },
-   {
-    "no": 4,
-    "title": "온풍기 6만3,900원 | 사무실 책상 아래, 오늘 밤 세일 끝",
-    "url": "https://blog.naver.com/MyBlog.naver",
-    "product": "한일 온풍기 미니 PTC 26년 신제품",
-    "price": "89,000 → 63,900 (28%)",
-    "affiliate": "https://naver.me/50BPtSNx",
-    "check": "링크 a태그 · 색상 1+2 · 사진 5장 · 2,021자 · 태그 15"
-   },
-   {
-    "no": 5,
-    "title": "갓세븐 마크 결혼 발표 | 11월 30일 새벽 손편지 전문",
-    "url": "https://blog.naver.com/MyBlog.naver",
-    "product": "핫이슈(제휴 링크·대가성 문구 0)",
-    "price": "-",
-    "affiliate": "",
-    "check": "색상 0 · naver.me 0 · 도표 3장 · 2,011자 · 태그 15"
-   }
-  ],
+  "posts": [],
   "drafts": [],
-  "clips": [
-   {
-    "title": "엔모 투웨이 집업 니트 밴딩 팬츠 세트 4col",
-    "url": "https://naver.me/xEXcxAzA",
-    "views": 1
-   },
-   {
-    "title": "남자 오버핏 투웨이 니트 집업 하찌",
-    "url": "https://naver.me/xfbP5kEz",
-    "views": 0
-   },
+  "clips": [],
+  "clipsYesterday": [
    {
     "title": "[헬레네made] 리얼느낌 밍크목도리 페이크퍼",
     "url": "https://naver.me/FwGL7Axa",
     "views": 1
-   }
-  ],
-  "clipsYesterday": [
-   {
-    "title": "마이클로드 남자 하프집업 골지 반집업 니트",
-    "url": "https://naver.me/5ho8ComR",
-    "views": 1
    },
    {
-    "title": "제로스트릿 포레 브이넥 울 베스트 GRAY",
-    "url": "https://naver.me/FIc7jc9o",
+    "title": "남자 오버핏 투웨이 니트 집업 하찌 (블루트)",
+    "url": "https://naver.me/xfbP5kEz",
     "views": 0
    },
    {
-    "title": "피팅남 우글 겨울 웰론 항공 패딩 점퍼",
-    "url": "https://naver.me/FKGLkGgg",
-    "views": 2
+    "title": "엔모 투웨이 집업 니트 밴딩 팬츠 세트 4col (제이플로우)",
+    "url": "https://naver.me/xEXcxAzA",
+    "views": 1
    }
   ],
-  "label": "11/30 (월) 새벽 기준",
+  "label": "12/01 (화) 새벽 기준",
   "perf": {
-   "date": "2026-11-29",
-   "blogViews": 23,
-   "blogLikes": 16,
-   "blogComments": 2,
-   "followers": 49,
-   "aiBriefing": "AI 브리핑 인용 167건 (전일 153 → +14) · 네이버 메이트 선정 여부는 앱에서만 확인 가능",
-   "inflow": "PostList 55.6% · 블로그 모바일 22.2% · 블로그검색 모바일 11.1% · PC 5.6% · 블로그검색 PC 5.6% → 검색 유입 첫 발생(16.7%)",
+   "date": "2026-11-30",
+   "blogViews": 20,
+   "blogLikes": 12,
+   "blogComments": 5,
+   "followers": 71,
+   "aiBriefing": "AI 브리핑 인용 169건 (전일 167 → +2) · 네이버 메이트 선정 여부는 앱에서만 확인 가능",
+   "inflow": "네이버 블로그 모바일 66.67% · 블로그 PC 11.11% · 블로그검색 PC 11.11% · 블로그검색 모바일 11.11% → 검색 22.2%(11/29 16.7%)",
    "clipViews": {
+    "퍼 목도리(11/30)": 1,
+    "하찌 니트(11/30)": 0,
+    "니트 셋업(11/30)": 1,
     "하프집업 니트(11/29)": 1,
     "울 베스트(11/29)": 0,
-    "항공 패딩(11/29)": 2,
+    "항공 패딩(11/29)": 3,
     "스파오 헨리넥(11/27)": 13,
     "디키즈(11/26)": 13,
     "후아유(11/26)": 14,
-    "라드 코듀로이(11/25)": 52
+    "라드 코듀로이(11/25)": 54
    },
-   "note": "11/29 조회 23회(11/28 6회 → +283%) · 공감 16 · 댓글 2 · 이웃 +1(누적 49) · 신규 5건 중 3건만 조회(넥크림 2·둠스데이 4·탄소매트 1)"
+   "note": "11/30 조회 20회(11/29 23 → -13%) · 공감 12 · 댓글 5 · 이웃 71명(+22) · 신규 5건 중 2건만 조회(하프집업 2·항공패딩 1) · 1위 둠스데이 6회(11/29 핫이슈 글, 검색 유입)"
   },
   "shorts": {
    "channel": "영화회관",
@@ -224,38 +124,42 @@
    "items": [
     {
      "title": "그 화분이 직원을 먹었다 (The Little Shop of Horrors)",
-     "views": 1,
-     "retention": "—",
-     "effective": 0,
-     "tag": "11/30 22:52 게시 · 36초 · 나레이션 38%"
+     "views": 983,
+     "retention": "30%",
+     "tag": "11/30 21:52 게시 · 6시간 · 좋아요 2 · 유효 조회 미집계",
+     "postedAt": "2026-11-30 21:52"
     },
     {
      "title": "딸을 잃은 집에 간 며느리 (Dementia 13)",
      "views": 911,
      "retention": "46%",
      "effective": 791,
-     "tag": "11/30 18:50 게시 · 유효 791(87%) · 계속 시청 62.6% · 역대 최고 지속"
+     "tag": "11/30 18:50 게시 · 유효 791(87%) · 계속 시청 62.6% · 역대 최고 지속",
+     "postedAt": "2026-11-30 18:50"
     },
     {
      "title": "혼자 살아남았는데, 그들은 나를 괴물이라 불렀다 (The Last Man on Earth)",
      "views": 397,
      "retention": "32%",
      "effective": 88,
-     "tag": "11/30 12:44 게시 · 유효 88(22%) · 계속 시청 16.2% · 노출 저조"
+     "tag": "11/30 12:44 게시 · 유효 88(22%) · 계속 시청 16.2% · 노출 저조",
+     "postedAt": "2026-11-30 12:44"
     },
     {
      "title": "물에서 걸어 나온 여자, 차 안에서 시신으로 발견됐다 (Carnival of Souls)",
-     "views": 630,
+     "views": 1200,
      "retention": "32%",
      "effective": 324,
-     "tag": "11/29 21:57 게시 · 24시간 판정 유효 324(51%) · 노출 정상"
+     "tag": "11/29 21:57 게시 · 인기 목록 1.2천(반올림) · 게시 직후 '유효 0'은 집계 지연이었고 24시간 판정 51%",
+     "postedAt": "2026-11-29 21:57"
     },
     {
      "title": "밤새 좀비를 막아낸 남자를 아침에 사람이 쏘았다 (Night of the Living Dead)",
      "views": 627,
      "retention": "30%",
      "effective": 110,
-     "tag": "11/29 18:47 게시 · 계속 시청 22.9%"
+     "tag": "11/29 18:47 게시 · 계속 시청 22.9%",
+     "postedAt": "2026-11-29 18:47"
     },
     {
      "title": "제 살인을 신고하러 경찰서에 갔다 (D.O.A.)",
@@ -302,20 +206,20 @@
     "21:30"
    ],
    "channelStats": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "views": 8800,
     "validViews": 2200,
     "likes": 34,
     "subsDelta": 1,
-    "stay": 25.9,
-    "note": "28일 집계(11/30 23:20 조회): 조회 8.8천 · 유효 2.2천 · 좋아요 34 · 구독자 순증 +1 · 계속 시청 25.9%"
+    "stay": 26.0,
+    "note": "28일 집계(12/01 04:05 조회): 조회 8.8천 · 유효 2.2천 · 좋아요 34 · 구독자 순증 +1(총 44명) · 계속 시청 26.0% · 48시간 조회 7,220"
    }
   },
   "engage": {
    "afterPublishTarget": 15,
-   "completed": 10,
-   "note": "11/30 새벽 품앗이 10곳: 서이추 신청 9건(wizworld_·todaybombom·maplesonic6·eheh8792·archive_curator·our_inframince·bela__light·audreyhb12·yangmalpunch·dlalog 중 wilkanchoco 거부) · 맞춤 댓글 4곳 · 공감 3곳 · 나머지는 공감/댓글 모듈 없는 뉴스형 스킨",
-   "dailyTotal": 10
+   "completed": 0,
+   "dailyTotal": 0,
+   "note": "12/01 새벽 품앗이 진행 전"
   },
   "clipsOtherViews": {
    "luxtie": 4,
@@ -325,52 +229,44 @@
    "whoau": 14,
    "dickies": 13,
    "medicream": 7,
-   "radCord": 52,
-   "pastelPuffer": 7
+   "radCord": 54,
+   "pastelPuffer": 7,
+   "airPadding": 3,
+   "woolVest": 0,
+   "halfZip": 1
   },
   "postsYesterday": [
    {
     "no": 1,
-    "title": "🧥 니트 2만5,900원, 63% | 아우터 그대로 이너만 바꾸는 법",
-    "views": 0
+    "title": "🧥 남자 항공 패딩 3만9,800원 | 무진장 12/2 전 사이즈 90~110",
+    "views": 1
    },
    {
     "no": 2,
-    "title": "🧣 메리노울 머플러 5만9,250원 | 3만원 니트와 뭐가 다른가",
+    "title": "🧥 디키즈 워크자켓 8만9,000원 | 누빔 아우터, 어깨부터 보세요",
     "views": 0
    },
    {
     "no": 3,
-    "title": "넥크림(11/29 발행)",
+    "title": "🧥 하프집업 니트 2만1,900원 | 셔츠 대신 50% 할인 이너",
     "views": 2
    },
    {
     "no": 4,
-    "title": "탄소매트(11/29 발행)",
-    "views": 1
+    "title": "🔥 온풍기 6만3,900원 | 사무실 책상 아래, 오늘 밤 세일 끝",
+    "views": 0
    },
    {
     "no": 5,
-    "title": "어벤져스 둠스데이 (핫이슈)",
-    "views": 4
+    "title": "💍 갓세븐 마크 결혼 발표 | 11월 30일 새벽 손편지 전문",
+    "views": 0
    }
   ],
   "barter": {
-   "done": 10,
-   "target": 15,
-   "note": "서로이웃 신청 10곳 완료 · 공감·댓글은 밤 10시 품앗이로 이월",
-   "doneList": [
-    "enenwld",
-    "gongrecord",
-    "30shobbylife",
-    "wlgp716",
-    "ouo2366",
-    "mindend",
-    "hadiho1110",
-    "jhy0104522",
-    "xhvl21",
-    "white_cat81"
-   ]
+   "done": 0,
+   "target": 10,
+   "note": "12/01 새벽 품앗이 진행 전",
+   "doneList": []
   }
  },
  "brand": {
@@ -412,7 +308,7 @@
     "reward": "상품 60,000원",
     "cash": 0,
     "goods": 60000,
-    "apply": "30명 / 116명",
+    "apply": "30명 / 167명",
     "announce": "2026-12-01",
     "submitStart": "2026-12-02",
     "submitEnd": "2026-12-10",
@@ -426,7 +322,7 @@
     "reward": "상품 150,000원",
     "cash": 0,
     "goods": 150000,
-    "apply": "30명 / 186명",
+    "apply": "30명 / 254명",
     "announce": null,
     "submitStart": "2026-12-02",
     "submitEnd": "2026-12-10",
@@ -563,7 +459,8 @@
   ],
   "resultSummary": "11/26 세스코(현금 10만 원) 미선정 · 11/30 오전 발표분(에이투·글로브마크·엠킨) 변동 없음 · 나머지 11건 + 11/30 신규 1건(언파 치약) 선정 대기",
   "hold": [],
-  "holdNote": "11/29 마감 보류 2건(비움 가습마스크·JW중외 파워포맨)은 마감 경과로 종료 — 신청 불가"
+  "holdNote": "11/29 마감 보류 2건(비움 가습마스크·JW중외 파워포맨)은 마감 경과로 종료 — 신청 불가",
+  "checkedAt": "2026-11-30 19:02 · 대기 9 · 완료(미선정) 4 · 선정 0 · 제휴 수익 0원"
  },
  "musinsa": {
   "total": 21,

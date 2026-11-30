@@ -604,14 +604,25 @@ function renderDash() {
     $("#shortsList").innerHTML = (sh.items || []).map(v => {
       const r = parseFloat(String(v.retention || "").replace("%", ""));
       const tag = isNaN(r) ? "" : '<span class="tag ' + (r >= 50 ? "t-ok" : r >= 25 ? "t-wait" : "t-warn") + '">조회율 ' + esc(v.retention) + "</span>";
-      /* 유효 조회수(effective)가 있으면 노출 대비 시청 비율로 배포 상태를 한 줄로 보여준다 */
+      /* 유효 조회수(effective)가 있으면 노출 대비 시청 비율로 배포 상태를 한 줄로 보여준다.
+         게시 6시간 이내의 유효 0은 집계 지연이므로 '노출 이상'으로 단정하지 않는다.
+         (11/30 Carnival of Souls를 게시 21시간에 '노출 이상'으로 판정했지만 24시간 뒤 유효 51%였다) */
       let eff = "";
       if (v.effective !== undefined) {
         const ev = Number(v.effective || 0), vv = Number(v.views || 0);
         const ratio = vv > 0 ? ev / vv : 0;
-        const cls = ev === 0 ? "t-warn" : (ratio >= 0.5 ? "t-ok" : "t-wait");
-        eff = '<span class="tag ' + cls + '">유효 ' + ev.toLocaleString() + "회 · " +
-          (ev === 0 ? "노출 이상" : Math.round(ratio * 100) + "%") + "</span>";
+        let hours = null;
+        if (v.postedAt) {
+          const t0 = new Date(String(v.postedAt).replace(" ", "T")).getTime();
+          if (!isNaN(t0)) hours = (Date.now() - t0) / 3600000;
+        }
+        const settling = hours !== null && hours < 6;
+        const fresh = hours !== null && hours < 24;
+        const cls = ev === 0 ? (fresh ? "t-mute" : "t-warn") : (ratio >= 0.5 ? "t-ok" : "t-wait");
+        const label = (ev === 0)
+          ? (settling ? "집계 중" : (fresh ? "노출 확인 중" : "노출 이상"))
+          : (Math.round(ratio * 100) + "%" + (fresh ? " 잠정" : ""));
+        eff = '<span class="tag ' + cls + '">유효 ' + ev.toLocaleString() + "회 · " + label + "</span>";
       }
       return '<div class="item"><div class="no">▶</div><div class="body"><div class="ttl">' + esc(v.title) + "</div>" +
         '<div class="row"><span class="tag t-mute">' + Number(v.views || 0).toLocaleString() + "회</span>" + tag + eff +
