@@ -76,7 +76,7 @@
      "url": "https://naver.me/xEXcxAzA",
      "productUrl": "https://naver.me/xVRqBsgu",
      "length": "0:10",
-     "views20min": null
+     "views20min": 1
     },
     {
      "no": 2,
@@ -86,7 +86,7 @@
      "url": "https://naver.me/xfbP5kEz",
      "productUrl": "https://naver.me/Gjyr64or",
      "length": "0:10",
-     "views20min": null
+     "views20min": 0
     },
     {
      "no": 3,
@@ -96,12 +96,17 @@
      "url": "https://naver.me/FwGL7Axa",
      "productUrl": "https://naver.me/IDkjFS5R",
      "length": "0:10",
-     "views20min": null
+     "views20min": 1
     }
    ],
    "first20min": {
-    "checkedAt": "pending",
-    "note": "발행 후 20분 시점 확인 예정"
+    "checkedAt": "2026-11-30 20:03",
+    "knitSet": 1,
+    "hachiKnit": 0,
+    "furMuffler": 1,
+    "contents": 15,
+    "followers": 0,
+    "note": "발행 후 18~20분 · 48시간 룰(12/2)로 판정"
    }
   },
   "clicks": {
@@ -162,7 +167,7 @@
    {
     "title": "엔모 투웨이 집업 니트 밴딩 팬츠 세트 4col",
     "url": "https://naver.me/xEXcxAzA",
-    "views": 0
+    "views": 1
    },
    {
     "title": "남자 오버핏 투웨이 니트 집업 하찌",
@@ -172,7 +177,7 @@
    {
     "title": "[헬레네made] 리얼느낌 밍크목도리 페이크퍼",
     "url": "https://naver.me/FwGL7Axa",
-    "views": 0
+    "views": 1
    }
   ],
   "clipsYesterday": [
