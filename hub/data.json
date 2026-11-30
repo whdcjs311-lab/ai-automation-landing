@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-11-30",
-  "updatedAt": "2026.11.30 11:55 기준 (11/30 블로그 5건 발행 완료 · 커넥트 4건 + 핫이슈 1건)",
+  "updatedAt": "2026.11.30 19:45 기준 (11/30 블로그 5건 + 클립 3건 발행 완료 · 콘텐츠 15)",
   "source": "scheduled-actions/🧠-새벽-4시-1분-성과-분석-및-트렌드-업그레이드/notes.md · 📝 블로그 · 🎬 클립 · 📺 쇼츠 notes.md",
   "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
  },
@@ -61,51 +61,47 @@
   },
   "clip": {
    "target": 3,
-   "published": 0,
-   "pending": 3,
+   "published": 3,
+   "pending": 0,
    "scheduledAt": "19:30",
    "channel": "https://clip.naver.com/@pickstyle_daily",
-   "publishedAt": "2026-11-29 19:55~19:59 (전체 공개 3건)",
-   "note": "11/30 19:30 발행 예정 · 11/29 3건(콘텐츠 9→12)은 어제 목록에 기록",
+   "publishedAt": "2026-11-30 19:43~19:45 (전체 공개 3건)",
+   "note": "12월 첫 주 아이템 3축(그레이 니트 셋업·하찌 니트·페이크퍼 목도리) · 콘텐츠 12→15",
    "items": [
     {
      "no": 1,
-     "product": "마이클로드 남자 하프집업 골지 오버핏 반집업 니트 (7컬러)",
-     "price": "43,800 → 21,900 (50%)",
-     "category": "남성 데일리룩",
-     "url": "https://naver.me/5ho8ComR",
-     "productUrl": "https://naver.me/x8k1flJt",
+     "product": "엔모 투웨이 집업 니트 밴딩 팬츠 세트 4col (제이플로우)",
+     "price": "31,000 → 27,900 (10%)",
+     "category": "여성 데일리룩",
+     "url": "https://naver.me/xEXcxAzA",
+     "productUrl": "https://naver.me/xVRqBsgu",
      "length": "0:10",
-     "views20min": 1
+     "views20min": null
     },
     {
      "no": 2,
-     "product": "제로스트릿 포레 브이넥 울 베스트 GRAY",
-     "price": "89,000 → 49,000 (44%)",
-     "category": "여성 데일리룩",
-     "url": "https://naver.me/FIc7jc9o",
-     "productUrl": "https://naver.me/56XWQIdB",
+     "product": "남자 오버핏 투웨이 니트 집업 하찌 (블루트)",
+     "price": "34,800 → 32,800 (5%)",
+     "category": "남성 데일리룩",
+     "url": "https://naver.me/xfbP5kEz",
+     "productUrl": "https://naver.me/Gjyr64or",
      "length": "0:10",
-     "views20min": 0
+     "views20min": null
     },
     {
      "no": 3,
-     "product": "피팅남 우글 겨울 웰론 항공 패딩 점퍼 90-110",
-     "price": "47,800 → 39,800 (16%)",
-     "category": "남성 데일리룩",
-     "url": "https://naver.me/FKGLkGgg",
-     "productUrl": "https://naver.me/xLNXCaRd",
+     "product": "[헬레네made] 리얼느낌 밍크목도리 페이크퍼",
+     "price": "29,800 → 25,800 (13%)",
+     "category": "여성 데일리룩",
+     "url": "https://naver.me/FwGL7Axa",
+     "productUrl": "https://naver.me/IDkjFS5R",
      "length": "0:10",
-     "views20min": 1
+     "views20min": null
     }
    ],
    "first20min": {
-    "checkedAt": "2026-11-29 20:08",
-    "knit": 1,
-    "vest": 0,
-    "flightJacket": 1,
-    "contents": 12,
-    "followers": 0
+    "checkedAt": "pending",
+    "note": "발행 후 20분 시점 확인 예정"
    }
   },
   "clicks": {
@@ -162,22 +158,38 @@
    }
   ],
   "drafts": [],
-  "clips": [],
+  "clips": [
+   {
+    "title": "엔모 투웨이 집업 니트 밴딩 팬츠 세트 4col",
+    "url": "https://naver.me/xEXcxAzA",
+    "views": 0
+   },
+   {
+    "title": "남자 오버핏 투웨이 니트 집업 하찌",
+    "url": "https://naver.me/xfbP5kEz",
+    "views": 0
+   },
+   {
+    "title": "[헬레네made] 리얼느낌 밍크목도리 페이크퍼",
+    "url": "https://naver.me/FwGL7Axa",
+    "views": 0
+   }
+  ],
   "clipsYesterday": [
    {
-    "title": "마이클로드 하프집업 골지 니트 21,900",
+    "title": "마이클로드 남자 하프집업 골지 반집업 니트",
     "url": "https://naver.me/5ho8ComR",
-    "views": "1"
+    "views": 1
    },
    {
-    "title": "제로스트릿 포레 브이넥 울 베스트 49,000",
+    "title": "제로스트릿 포레 브이넥 울 베스트 GRAY",
     "url": "https://naver.me/FIc7jc9o",
-    "views": "0"
+    "views": 0
    },
    {
-    "title": "피팅남 웰론 항공 패딩 점퍼 39,800",
+    "title": "피팅남 우글 겨울 웰론 항공 패딩 점퍼",
     "url": "https://naver.me/FKGLkGgg",
-    "views": "2"
+    "views": 2
    }
   ],
   "label": "11/30 (월) 새벽 기준",
