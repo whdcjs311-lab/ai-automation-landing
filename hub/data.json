@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-01",
-  "updatedAt": "2026.12.01 13:15 기준 (블로그 5건 · 점심 쇼츠 1편 발행 완료)",
+  "updatedAt": "2026.12.01 20:00 기준 (블로그 5건 · 점심 쇼츠 1편 · 저녁 클립 3건 발행 완료)",
   "source": "scheduled-actions/🧠-새벽-4시-1분-성과-분석-및-트렌드-업그레이드/notes.md · 📝 블로그 · 🎬 클립 · 📺 쇼츠 notes.md",
   "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
  },
@@ -60,13 +60,44 @@
   },
   "clip": {
    "target": 3,
-   "published": 0,
-   "pending": 3,
+   "published": 3,
+   "pending": 0,
    "scheduledAt": "19:30",
    "channel": "https://clip.naver.com/@pickstyle_daily",
-   "note": "19:30 발행 예정 · 11/30 3건 8시간 조회 1·0·1(합계 2) · 콘텐츠 15개",
-   "items": [],
-   "first20min": null
+   "note": "12/01 19:30 발행 완료 3건 전체 공개 · 콘텐츠 15→18개 · 쇼핑커넥트 태그·광고 ON·AI 활용 ON",
+   "items": [
+    {
+     "no": 1,
+     "title": "마이클로드 1+1 사이드 핀턱 스웻 와이드 커브드 벌룬 트레이닝 팬츠",
+     "price": "49,800 → 29,800원(두 장, 40%)",
+     "rating": "4.78 · 리뷰 36",
+     "category": "남성 데일리룩",
+     "url": "https://naver.me/5mvol8OV",
+     "shopConnect": "https://naver.me/Ge7ECvZd",
+     "length": "10.0초"
+    },
+    {
+     "no": 2,
+     "title": "mamedro 남자꽈배기 케이블니트 두꺼운니트",
+     "price": "56,060 → 39,800원(29%)",
+     "rating": "4.96 · 리뷰 25",
+     "category": "남성 데일리룩",
+     "url": "https://naver.me/5IfGDAK2",
+     "shopConnect": "https://naver.me/5JqWcewv",
+     "length": "10.0초"
+    },
+    {
+     "no": 3,
+     "title": "코이블리 (백화점 납품) 겨울 하이넥 스웨이드 밍크 페이크퍼 크롭 무스탕",
+     "price": "149,000 → 109,000원(26%)",
+     "rating": "4.68 · 리뷰 978",
+     "category": "여성 데일리룩",
+     "url": "https://naver.me/xeFZ9xpP",
+     "shopConnect": "https://naver.me/5JqWcI1Q",
+     "length": "10.0초"
+    }
+   ],
+   "first20min": "발행 직후 0·0·0회(발행 2~7분 시점) — 48시간 룰(12/03 판정) 유지"
   },
   "clicks": {
    "shoppingConnect": 31,
@@ -117,7 +148,23 @@
    }
   ],
   "drafts": [],
-  "clips": [],
+  "clips": [
+   {
+    "title": "1+1 핀턱 벌룬 스웻 트레이닝 팬츠 (마이클로드)",
+    "url": "https://naver.me/5mvol8OV",
+    "views": 0
+   },
+   {
+    "title": "남자꽈배기 케이블니트 두꺼운니트 (mamedro)",
+    "url": "https://naver.me/5IfGDAK2",
+    "views": 0
+   },
+   {
+    "title": "하이넥 스웨이드 페이크퍼 크롭 무스탕 (코이블리)",
+    "url": "https://naver.me/xeFZ9xpP",
+    "views": 0
+   }
+  ],
   "clipsYesterday": [
    {
     "title": "[헬레네made] 리얼느낌 밍크목도리 페이크퍼",
