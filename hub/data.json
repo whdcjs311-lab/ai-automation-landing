@@ -208,29 +208,37 @@
   "shorts": {
    "channel": "영화회관",
    "subscribers": 44,
-   "videos": 14,
+   "videos": 15,
    "items": [
     {
-     "title": "남편 손에 총을 쥐여 준 여자 (The Strange Love of Martha Ivers)",
+     "title": "부하에게 폭탄을 준 보스 (The Big Combo)",
      "views": 0,
      "retention": "—",
-     "tag": "12/01 18:55 게시 · 전체 공개 · 저작권 문제 없음 · 집계 전(6시간 이내는 '진행 중') · 36초 · 나레이션 43.3%",
+     "tag": "12/01 21:56 게시 · 전체 공개 · 저작권 문제 없음 · 집계 전(진행 중) · 36초 · 나레이션 46.9%",
+     "postedAt": "2026-12-01 21:56",
+     "url": "https://youtube.com/shorts/nCTMtwbpCAc"
+    },
+    {
+     "title": "남편 손에 총을 쥐여 준 여자 (The Strange Love of Martha Ivers)",
+     "views": 2,
+     "retention": "123.9%",
+     "tag": "12/01 18:55 게시 · 진행 중(3시간 15분) · 조회 2 · 계속 시청 123.9% · 6시간 이내 값은 '진행 중'(규칙 12)",
      "postedAt": "2026-12-01 18:55",
      "url": "https://youtube.com/shorts/ghydG9Kgn1c"
     },
     {
      "title": "얼굴이 똑같은 의사를 죽였다 (Hollow Triumph)",
-     "views": 480,
-     "retention": "18.5%",
-     "tag": "12/01 13:08 게시 · 5시간 40분(진행 중) · 조회 480 · 계속 시청 18.5%(이탈 81.5%) · 좋아요 2 · 60분 조회 1 · 유효 미집계",
+     "views": 482,
+     "retention": "18.4%",
+     "tag": "12/01 13:08 게시 · 9시간 15분(진행 중) · 조회 482 · 계속 시청 18.4%(이탈 81.6%) · 좋아요 2 · 60분 조회 1 · 유효 미집계",
      "postedAt": "2026-12-01 13:08",
      "url": "https://youtube.com/shorts/16-rfMOF7kw"
     },
     {
      "title": "그 화분이 직원을 먹었다 (The Little Shop of Horrors)",
-     "views": 985,
+     "views": 986,
      "retention": "10.6%",
-     "tag": "11/30 21:52 게시 · 24시간 판정 · 조회 985 · 계속 시청 10.6%(이탈 89.4%) · 좋아요 2 · 배포는 정상, 지속 저조",
+     "tag": "11/30 21:52 게시 · 24시간+ · 조회 986 · 계속 시청 10.6% · 유입 쇼츠 피드 951·YouTube 검색 23",
      "postedAt": "2026-11-30 21:52"
     },
     {
@@ -316,7 +324,7 @@
     "likes": 34,
     "subsDelta": 1,
     "stay": 26.0,
-    "note": "28일 집계(12/01 04:05 조회): 조회 8.8천 · 유효 2.2천 · 좋아요 34 · 구독자 순증 +1(총 44명) · 계속 시청 26.0% · 48시간 조회 7,220 | 12/01 18:45 확인: LSoH 985(24h·계속 시청 10.6%) · Dementia 13 1,321 · Last Man 927 · Carnival 1,278 · NotLD 1,184 · Hollow Triumph 480(5h40m·18.5%)"
+    "note": "28일 집계(12/01 04:05 조회): 조회 8.8천 · 유효 2.2천 · 좋아요 34 · 구독자 순증 +1(총 44명) · 계속 시청 26.0% · 48시간 조회 7,220 | 12/01 21:55 확인: Martha Ivers 2(3h15m·123.9%) · Hollow Triumph 482(9h15m·18.4%) · LSoH 986(24h+·10.6%·검색유입 23) · Dementia 13 1,323 · Last Man 927 · Carnival 1,280 · NotLD 1,185"
    }
   },
   "engage": {
