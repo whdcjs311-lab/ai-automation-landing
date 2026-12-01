@@ -965,7 +965,7 @@ def make_strategy(entries, now):
         "7. 투자·경제 글은 매수·매도 추천 없이 계산 예시와 체크리스트만 — 유사투자자문 리스크 회피",
         "8. 쇼핑 글은 실측·반품비가 확인된 상품만, 5만 원 이하를 우선으로 링크 배분",
         "9. 방송·연예 키워드는 19:30 클립 슬롯에서 3초 훅으로 재활용",
-        f"10. 이 목록은 매시간 정각 GitHub Actions가 갱신합니다 — 다음 갱신 {nxt.strftime('%H:%M')} KST",
+        f"10. 이 목록은 매시간 정각에 자동 갱신됩니다 — 다음 갱신 {nxt.strftime('%H:%M')} KST",
     ]
     return lines[:10]
 
@@ -1013,7 +1013,8 @@ def main(argv):
         {
             "updated": now.strftime("%Y-%m-%d"),
             "updatedAt": now.strftime("%Y.%m.%d %H:%M 기준 (매시간 자동 갱신)"),
-            "routines": "매시간 정각 자동 갱신 (GitHub Actions · 구글 트렌드 + 구글 뉴스 RSS)",
+            "updatedISO": now.isoformat(timespec="seconds"),
+            "routines": "매시간 정각 자동 갱신 (구글 트렌드 + 구글 뉴스 RSS)",
             "sources": "구글 트렌드 한국 실시간 검색어(trends.google.com/trending/rss?geo=KR) · "
                        "구글 뉴스 한국 토픽 RSS(경제·연예·IT/과학·대한민국) · "
                        "구글 뉴스 검색 RSS(패션·할인·체험단·연말정산)",
