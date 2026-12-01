@@ -47,6 +47,14 @@ CH_OF = {
     "체험단·리워드": "공통",
 }
 MONEY_OF = {"쇼핑 커넥트": 5, "방송·연예": 3, "자동차·IT·AI": 3, "투자·경제": 4, "체험단·리워드": 3}
+
+# 사전(GENERIC) 문안을 그대로 쓰면 여러 키워드가 같은 추천 문장을 받는다(2026-12-02: 주방·침구·김장·겨울방학이
+# 모두 '가격보다 소재·실측·반품 조건'이었다). 성격이 다른 키워드는 전용 각도로 바꾼다.
+FALLBACK_ANGLE = {
+    "김장": "김장 재료·용량 단가와 보관 기간으로 비교",
+    "겨울방학": "겨울방학 체험단·프로그램 신청 조건과 마감일",
+    "주방·침구": "실측·소재·반품 조건으로 거르는 주방·침구",
+}
 TYPE_OF = {
     "쇼핑 커넥트": "쇼핑 커넥트 · 시즌 상품",
     "방송·연예": "애드포스트 · 연예 이슈 트래픽",
@@ -907,6 +915,7 @@ def make_entry(idx, b, ratio, now):
         clip, look = prof["clip"], prof.get("look")
     else:
         # 사전에 없는 키워드: 항목마다 문안 순서를 돌려 같은 분야가 반복돼 보이지 않게
+        angle = FALLBACK_ANGLE.get(kw, angle)
         g_titles = [t.replace("{kw}", kw) for t in gen["titles"]]
         rot = idx % len(g_titles)
         titles = (g_titles[rot:] + g_titles[:rot])[:3]
