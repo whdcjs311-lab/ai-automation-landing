@@ -158,13 +158,21 @@
   "shorts": {
    "channel": "영화회관",
    "subscribers": 44,
-   "videos": 16,
+   "videos": 17,
    "items": [
     {
-     "title": "죽으러 간 남자의 이름은 신문이 지어냈다 (Meet John Doe)",
+     "title": "남편을 찾아준 남자가 남편을 죽이러 왔다 (Woman on the Run)",
      "views": 0,
      "retention": "—",
-     "tag": "12/02 12:52 게시 · 전체 공개 · 36초 · 나레이션 44.7% · 저작권 이상 없음 · 진행 중(6시간 판정 금지)",
+     "tag": "12/02 18:37 게시 · 전체 공개 · 36초 · 나레이션 45.0% · −13.9 LUFS · 저작권 이상 없음 · 진행 중(6시간 판정 금지)",
+     "postedAt": "2026-12-02 18:37",
+     "url": "https://youtube.com/shorts/U6IHtwGLkFk"
+    },
+    {
+     "title": "죽으러 간 남자의 이름은 신문이 지어냈다 (Meet John Doe)",
+     "views": 301,
+     "retention": "28.6%",
+     "tag": "12/02 12:52 게시 · 7시간 · 조회 301(대시보드 374) · 평균 조회율 28.6% · 배포 정상 · 진행 중",
      "postedAt": "2026-12-02 12:52",
      "url": "https://youtube.com/shorts/6TwymOsvXcE"
     },
@@ -172,7 +180,7 @@
      "title": "부하에게 폭탄을 준 보스 (The Big Combo)",
      "views": 2,
      "retention": "129%",
-     "tag": "12/01 21:56 게시 · 14시간 52분 · 조회 2 · 유효 1 · 계속 시청 100%(1명) · 평균 조회율 129%(루프) · 잠정",
+     "tag": "12/01 21:56 게시 · 22시간 49분 · 조회 2 · 노출 저조(24시간 재확인 필요)",
      "postedAt": "2026-12-01 21:56",
      "url": "https://youtube.com/shorts/nCTMtwbpCAc"
     },
@@ -180,7 +188,7 @@
      "title": "남편 손에 총을 쥐여 준 여자 (The Strange Love of Martha Ivers)",
      "views": 2,
      "retention": "45초(계속 100%)",
-     "tag": "12/01 18:55 게시 · 18시간 · 조회 2 · 유효 1 · 계속 시청 100%(1명) · 노출 저조",
+     "tag": "12/01 18:55 게시 · 26시간 · 조회 2 · 노출 저조",
      "postedAt": "2026-12-01 18:55",
      "url": "https://youtube.com/shorts/ghydG9Kgn1c"
     },
