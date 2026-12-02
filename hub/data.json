@@ -158,29 +158,37 @@
   "shorts": {
    "channel": "영화회관",
    "subscribers": 44,
-   "videos": 15,
+   "videos": 16,
    "items": [
+    {
+     "title": "죽으러 간 남자의 이름은 신문이 지어냈다 (Meet John Doe)",
+     "views": 0,
+     "retention": "—",
+     "tag": "12/02 12:52 게시 · 전체 공개 · 36초 · 나레이션 44.7% · 저작권 이상 없음 · 진행 중(6시간 판정 금지)",
+     "postedAt": "2026-12-02 12:52",
+     "url": "https://youtube.com/shorts/6TwymOsvXcE"
+    },
     {
      "title": "부하에게 폭탄을 준 보스 (The Big Combo)",
      "views": 2,
-     "retention": "129%(2조회 기준)",
-     "tag": "12/01 21:56 게시 · 진행 중(6시간) · 평균 조회율 129%(루프) · 36초",
+     "retention": "129%",
+     "tag": "12/01 21:56 게시 · 14시간 52분 · 조회 2 · 유효 1 · 계속 시청 100%(1명) · 평균 조회율 129%(루프) · 잠정",
      "postedAt": "2026-12-01 21:56",
      "url": "https://youtube.com/shorts/nCTMtwbpCAc"
     },
     {
      "title": "남편 손에 총을 쥐여 준 여자 (The Strange Love of Martha Ivers)",
      "views": 2,
-     "retention": "—",
-     "tag": "12/01 18:55 게시 · 진행 중(9시간) · 조회 2 · 집계 지연(24시간 판정)",
+     "retention": "45초(계속 100%)",
+     "tag": "12/01 18:55 게시 · 18시간 · 조회 2 · 유효 1 · 계속 시청 100%(1명) · 노출 저조",
      "postedAt": "2026-12-01 18:55",
      "url": "https://youtube.com/shorts/ghydG9Kgn1c"
     },
     {
      "title": "얼굴이 똑같은 의사를 죽였다 (Hollow Triumph)",
-     "views": 476,
-     "retention": "18.4%(5시간)",
-     "tag": "12/01 13:08 게시 · 15시간 조회 476 · 5시간 480에서 정체(증가 없음) · 24시간 판정 대기",
+     "views": 940,
+     "retention": "40%(계속 21.1%)",
+     "tag": "12/01 13:08 게시 · 24시간 판정: 조회 940 · 유효 201(21%) · 평균 조회율 40% · 계속 시청 21.1% · 좋아요 3 → 노출 저조(15시간 476→24시간 940, 정체 아님)",
      "postedAt": "2026-12-01 13:08",
      "url": "https://youtube.com/shorts/16-rfMOF7kw"
     },
