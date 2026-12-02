@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-02",
-  "updatedAt": "2026.12.02 04:25 기준 (전 채널 실측 · 키워드 스팟 자동 갱신 복구)",
+  "updatedAt": "2026.12.02 10:05 기준 (브랜드 커넥트 발표 확인 · 무칸·떼르디2·벨카 미선정, 선정 대기 7건)",
   "source": "scheduled-actions/🧠-새벽-4시-1분-성과-분석-및-트렌드-업그레이드/notes.md · 📝 블로그 · 🎬 클립 · 📺 쇼츠 notes.md",
   "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
  },
@@ -293,7 +293,7 @@
     "submitEnd": "2026-12-10",
     "mission": "블로그 1건 · 6개월 공개 유지 · 지정 키워드 사용",
     "url": "https://brandconnect.naver.com/campaign",
-    "status": "선정 대기"
+    "status": "미선정 (2026-12-02 확인)"
    },
    {
     "id": "terdi-gwalsa",
@@ -307,7 +307,7 @@
     "submitEnd": "2026-12-10",
     "mission": "블로그 1건 · 6개월 공개 유지 · 페이스/바디 랜덤 제공",
     "url": "https://brandconnect.naver.com/campaign",
-    "status": "선정 대기"
+    "status": "미선정 (2026-12-02 확인)"
    },
    {
     "id": "betterskin",
@@ -315,13 +315,13 @@
     "reward": "상품 42,000원",
     "cash": 0,
     "goods": 42000,
-    "apply": "20명 / 106명",
+    "apply": "20명 / 131명",
     "announce": null,
     "submitStart": "2026-12-02",
     "submitEnd": "2026-12-18",
     "mission": "블로그 1건 · 선정 시 무료 쿠폰으로 직접 주문(자부담 0원)",
     "url": "https://brandconnect.naver.com/campaign",
-    "status": "선정 대기"
+    "status": "선정 대기 (발표일 12/02 · 오전 10시 미반영)"
    },
    {
     "id": "scotch",
@@ -329,13 +329,13 @@
     "reward": "상품 22,000원",
     "cash": 0,
     "goods": 22000,
-    "apply": "20명 / 163명",
+    "apply": "20명 / 174명",
     "announce": null,
     "submitStart": "2026-12-07",
     "submitEnd": "2026-12-20",
     "mission": "블로그 1건 · 200자 이상 · 사진 5장 · 지정 키워드",
     "url": "https://brandconnect.naver.com/campaign",
-    "status": "선정 대기"
+    "status": "선정 대기 (발표 12/03 예정)"
    },
    {
     "id": "popo",
@@ -343,13 +343,13 @@
     "reward": "상품 27,000원",
     "cash": 0,
     "goods": 27000,
-    "apply": "20명 / 98명",
+    "apply": "20명 / 107명",
     "announce": null,
     "submitStart": "2026-12-03",
     "submitEnd": "2026-12-10",
     "mission": "블로그 1건 · 1,500자 · 사진 10장 · GIF/숏영상 2개 · 필수 키워드·구매링크",
     "url": "https://brandconnect.naver.com/campaign",
-    "status": "선정 대기"
+    "status": "선정 대기 (발표 12/03 예정)"
    },
    {
     "id": "killpaf",
@@ -357,13 +357,13 @@
     "reward": "상품 11,900원",
     "cash": 0,
     "goods": 11900,
-    "apply": "50명 / 29명",
+    "apply": "50명 / 34명",
     "announce": null,
     "submitStart": "2026-12-07",
     "submitEnd": "2026-12-20",
     "mission": "블로그 1건 · 200자 · 사진 5장 · 해시태그 3회 이상 · 6개월 유지",
     "url": "https://brandconnect.naver.com/campaign",
-    "status": "선정 대기"
+    "status": "선정 대기 (발표 12/04 예정)"
    },
    {
     "id": "aitwo-earphone",
@@ -391,7 +391,7 @@
     "submitEnd": "2026-12-17",
     "mission": "블로그 1건 필수(인스타·유튜브 선택) · 쇼핑커넥트 링크 필수 · 6개월 유지 · 3,000자 내외",
     "url": "https://brandconnect.naver.com/campaign",
-    "status": "선정 대기 (11/27 신청)"
+    "status": "미선정 (2026-12-02 확인)"
    },
    {
     "id": "globemark-ios",
@@ -427,13 +427,13 @@
     "reward": "상품 24,100원",
     "cash": 0,
     "goods": 24100,
-    "apply": "5명 / 156명",
+    "apply": "5명 / 160명",
     "announce": "2026-12-08",
     "submitStart": "2026-12-14",
     "submitEnd": "2026-12-20",
     "mission": "블로그 1건 · 사진 5장 이상 · 1,000자 이상 · 제품 사용 7일 후 게시 · 6개월 공개 유지 · 2차 활용 동의 없음",
     "url": "https://brandconnect.naver.com/campaign",
-    "status": "선정 대기 (2026-11-30 신청)"
+    "status": "선정 대기 (발표 12/08 예정)"
    },
    {
     "id": "mukan-bb",
@@ -447,7 +447,7 @@
     "submitEnd": "2026-12-13",
     "mission": "블로그 1건 · 1,000자 이상 · 사진 5~10장 · GIF/짧은 영상 1개 · 남성이 얼굴에 바르는 이미지 필수 · 6개월 유지",
     "url": "https://brandconnect.naver.com/campaign",
-    "status": "선정 대기 (2026-12-01 신청)"
+    "status": "미선정 (2026-12-02 발표)"
    },
    {
     "id": "bajal-beret",
@@ -455,13 +455,13 @@
     "reward": "상품 48,000원",
     "cash": 0,
     "goods": 48000,
-    "apply": "10명 / 59명",
+    "apply": "10명 / 67명",
     "announce": "2026-12-02",
     "submitStart": "2026-12-02",
     "submitEnd": "2026-12-15",
     "mission": "블로그 1건 · 사진 10장 이상(착용컷 6+제품컷 4) · 착용 영상 15초 또는 GIF · 6개월 유지",
     "url": "https://brandconnect.naver.com/campaign",
-    "status": "선정 대기 (2026-12-01 신청)"
+    "status": "선정 대기 (발표일 12/02 · 오전 10시 미반영)"
    },
    {
     "id": "wearroom-ios",
@@ -469,13 +469,13 @@
     "reward": "평생이용권 29,900원 (디지털)",
     "cash": 0,
     "goods": 29900,
-    "apply": "20명 / 3명",
+    "apply": "20명 / 8명",
     "announce": "2026-12-07",
     "submitStart": "2026-12-07",
     "submitEnd": "2026-12-13",
     "mission": "블로그 1건 · 아이폰 앱 사용 이미지 10장 내외 · 앱스토어 별5 평점 캡처 · 키워드 '옷장 정리 어플, 웨어룸 Wearroom'",
     "url": "https://brandconnect.naver.com/campaign",
-    "status": "선정 대기 (2026-12-01 신청)"
+    "status": "선정 대기 (발표 12/07 예정)"
    }
   ],
   "resultSummary": "11/26 세스코 · 11/30 에이투·글로브마크·엠킨 · 12/01 인센스 = 미선정 5건 · 선정 대기 11건(462,000원 상당) · 떼르디 2건은 12/01 발표일이나 아직 대기 표시",
@@ -489,7 +489,7 @@
   "announceRange": "2026-12-01~2026-12-03",
   "reviewPeriod": "2026-12-04~2026-12-18",
   "url": "https://www.musinsa.com/preuser",
-  "note": "앱 전용 신청 · 당첨 시 사진 5장 + 200자 후기(12/4~12/18) · 11/26~12/01 6일 연속 웹 목록 Cloudflare 차단(/preuser) — 다만 공개 JSON(/preuser/main, /preuser/events/{id})으로 모집인원·신청자·판매가는 확인 가능 · 5만원 초과 상품은 제세공과금 22%",
+  "note": "앱 전용 신청 · 당첨 시 사진 5장 + 200자 후기(12/4~12/18) · 11/26~12/02 7일 연속 웹 목록 Cloudflare 차단(/preuser) — 공개 JSON(/preuser/main?page=N)으로 모집인원·신청자·판매가 확인 가능(등록순 정렬만 지원) · 5만원 초과 상품은 제세공과금 22%",
   "items": [
    {
     "name": "소닉플로우 미니 드라이기",
