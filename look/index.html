@@ -345,20 +345,28 @@ function analyze(){
  let hscore=84,hnote="상하의 색 거리가 적당해 안정적으로 읽혀요.";
  if(con==="톤온톤"){hscore=90;hnote="톤온톤이라 차분하고 단정해 보여요. 소재 차이로 입체감을 주세요."}
  else if(con==="하이 콘트라스트"){hscore=81;hnote="명도 대비가 강해 또렷한 인상이에요. 포인트는 한 곳만 두세요."}
- if(d<12){hscore-=6;hnote="두 색이 거의 붙어 보여 경계가 흐려질 수 있어요. 벨트나 아우터로 선을 만들어 주세요."}
- const score=Math.max(64,Math.min(97,Math.round(66+(100-d)/6+(con==="밸런스"?7:con==="톤온톤"?6:3)+items.reduce((a,i)=>a+i.conf,0)/(items.length*14))));
+ const dP=Math.min(100,d/441*100);
+ if(dP<4){hscore-=6;hnote="두 색이 거의 붙어 보여 경계가 흐려질 수 있어요. 벨트나 아우터로 선을 만들어 주세요."}
  const seen=new Set(),palette=items.filter(i=>!seen.has(i.color)&&seen.add(i.color)).map(i=>({color:i.color,hex:i.hex}));
+ const toneCount=palette.length;
+ const shoe=items[2];
+ const shoeGap=shoe?dE(shoe.hex,bot.hex):null;
+ const threeTone=toneCount<=3?2:toneCount>=5?-3:-1;
+ const score=Math.max(64,Math.min(97,Math.round(66+(100-dP)/6+(con==="밸런스"?7:con==="톤온톤"?6:3)+items.reduce((a,i)=>a+i.conf,0)/(items.length*14)+threeTone)));
  const tips=[
   con==="하이 콘트라스트"?"상하의 명도 차가 커서 시선이 허리선에 모여요. 벨트나 이너로 톤을 이어 주세요."
    :con==="톤온톤"?"톤온톤이라 단정해요. 니트·가죽처럼 질감이 다른 소재를 섞어 입체감을 더해 보세요."
    :"상하의 명도 균형이 좋아요. 포인트는 한 곳만 더해 주세요.",
-  "신발 색을 하의와 같은 계열로 맞추면 다리 라인이 길어 보여요.",
-  `사진에서 ${top.color} 상의가 가장 넓은 면적이에요. 이 색을 기준으로 아우터를 고르면 안정적이에요.`,
-  "전신이 나온 사진일수록 영역 분석이 정확해요."];
+  toneCount<=3?`색은 ${toneCount}가지예요. 3톤 규칙(무채색 2 + 포인트 1) 안에 들어왔어요.`
+   :`색이 ${toneCount}가지예요. 3톤까지만 남기고 하나를 빼면 훨씬 정돈돼 보여요.`,
+  shoeGap==null?"신발 색을 하의와 같은 계열로 맞추면 다리 라인이 길어 보여요."
+   :shoeGap<=22?"신발이 하의와 같은 계열이라 발목에서 라인이 끊기지 않아요. 밑단은 신발 등판 위 2~4cm가 가장 안정적이에요."
+   :"신발 색이 하의와 따로 놀아 발목 선이 끊겨 보여요. 밑단이 신발을 덮더라도 2~4cm만 보이게 맞추면 다리가 길어 보여요.",
+  "상의 밑단이 골반 위에서 끝나면(상의 짧게 · 하의 넓게) 같은 키에도 다리가 길어 보여요."];
  const harmony={score:hscore,note:hnote,type:con};
  return{score,tone,contrast:con,summary:`${top.color} 상의와 ${bot.color} 하의가 중심인 ${tone} 룩이에요. ${con==="톤온톤"?"명도 차가 작아 차분하고 단정한 인상이에요.":con==="하이 콘트라스트"?"상하의 명도 대비가 강해 또렷한 인상이에요.":"상하의 명도 균형이 안정적이에요."}`,
   tags:["#"+tone.replace(" ",""),"#"+con.replace(" ",""),"#"+br+"무드"],items,palette,tips,harmony,
-  warmCool:warm>=cool?"웜":"쿨",brightness:br};
+  toneCount,shoeGap,warmCool:warm>=cool?"웜":"쿨",brightness:br};
 }
 
 /* ---------- 코디 생성 엔진 ---------- */
@@ -415,7 +423,8 @@ const AIP=()=>`당신은 한국 남성 패션 스타일리스트입니다. 사�
 2) 세트마다 아우터, 상의, 하의, 신발, 액세서리 5개 슬롯을 반드시 모두 채우세요. 액세서리는 볼캡·비니·버킷햇·가방·벨트·안경·목걸이·머플러·유선이어폰·시계 중에서 그 조합에 실제로 어울리는 것 하나.
 3) name은 쇼핑몰에서 그대로 검색되는 구체적인 한국어 상품명으로 쓰세요(색 + 소재 + 핏/기장 + 품목). 예: "차콜 크롭 울 집업", "올리브 와이드 치노 팬츠", "브라운 스웨이드 로퍼".
 4) color는 한국어 색 이름, hex는 그 색의 #RRGGBB, fit은 핏과 기장(예: "세미오버 · 힙 커버"), reason은 왜 이 조합에 맞는지 한 문장, searchQuery는 무신사·네이버쇼핑·쿠팡에 그대로 넣을 한국어 검색어입니다.
-5) 날씨에 맞는 소재·기장만 고르세요(7도 이하 코트·패딩·부츠, 28도 이상 반소매·린넨). 세트 안에서 색은 3~4개로 제한하세요.
+5) 날씨에 맞는 소재·기장만 고르세요(7도 이하 코트·패딩·부츠, 28도 이상 반소매·린넨). 세트 안에서 색은 3톤(무채색 2 + 포인트 1)으로 제한하세요.
+6) 비율 규칙 3가지를 모든 세트에 적용하세요. ① 상의 짧게 · 하의 넓게 — 상의 밑단은 골반 위에서 끝나고 하의는 와이드·벌룬. ② 발목 2~4cm — 하의 밑단과 신발 사이에 2~4cm만 보이게 하고, 신발 색은 하의와 같은 계열로. ③ 3톤 — 네 번째 색이 들어가면 무너집니다. reason에 이 중 어떤 규칙을 지켰는지 한 조각 넣으세요.
 
 한국어 JSON으로만 답하세요:
 {"score":0-100,"tone":"","contrast":"","summary":"","tags":[""],"items":[{"cat":"상의","color":"","conf":0-100,"hex":"#RRGGBB"}],"palette":[{"color":"","hex":"#RRGGBB"}],"tips":[""],"harmony":{"score":0-100,"note":""},"bodyTips":[""],

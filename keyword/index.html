@@ -344,7 +344,20 @@ function renderAll(){
     el.style.color = '#fca5a5';
   })();
   if(m.disclaimer) document.getElementById('foot').textContent = '※ '+m.disclaimer;
-  document.getElementById('plan').textContent = STRATEGY.join('\n');
+  // 전략 마지막 줄의 '다음 갱신 HH:00'은 빌드 시각 기준이라 지금 시각과 어긋난다 → 실제 updatedISO로 다시 계산
+  const planEl = document.getElementById('plan');
+  if(planEl){
+    let lines = STRATEGY.slice();
+    const tt = m.updatedISO ? Date.parse(m.updatedISO) : NaN;
+    if(!isNaN(tt)){
+      const hrs = (Date.now() - tt) / 3600000;
+      const nx = new Date(tt + 3600000);
+      const hh = String(nx.getHours()).padStart(2,'0');
+      const note = hrs < 3 ? `다음 갱신 ${hh}:00경` : '갱신이 지연되고 있습니다 — 다음 정각에 자동 재시도';
+      lines = lines.map(s => /다음 갱신/.test(s) ? s.replace(/다음 갱신.*$/, note) : s);
+    }
+    planEl.textContent = lines.join('\n');
+  }
   document.getElementById('quick').innerHTML = (META.quick||['블랙프라이데이 아우터','기준금리 인상','청룡영화제 수상작','겨울 경량패딩']).map(q=>`<button type="button" data-q="${esc(q)}">${esc(q)}</button>`).join('');
   document.querySelectorAll('#quick button').forEach(b=>b.onclick=()=>{ document.getElementById('q').value=b.dataset.q; analyze(); });
 }
