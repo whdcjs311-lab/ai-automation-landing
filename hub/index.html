@@ -389,6 +389,14 @@ footer{color:var(--muted);font-size:11.5px;margin-top:20px;line-height:1.7}
 const $ = s => document.querySelector(s);
 const $$ = s => Array.from(document.querySelectorAll(s));
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+/* 공개 저장소(GitHub Pages)에는 개인 블로그 ID를 넣지 않는 규칙이라 글 URL은 MyBlog.naver 로 마스킹해 둔다.
+   마스킹된 URL은 눌러도 404가 나므로 링크로 만들지 않고, 보안 규칙 때문에 숨겼다는 것을 툴팁으로 알린다. */
+const isMaskedUrl = u => !u || /MyBlog\.naver/i.test(String(u));
+const MASK_TITLE = "공개 저장소 보안 규칙으로 링크를 숨겼습니다 · 네이버 블로그 앱에서 확인";
+function outLink(u, text, attr) {
+  if (isMaskedUrl(u)) return '<span style="border-bottom:1px dotted currentColor;cursor:help" title="' + esc(MASK_TITLE) + '">' + esc(text) + "</span>";
+  return '<a href="' + esc(u) + '" target="_blank" rel="noopener"' + (attr || "") + ">" + esc(text) + "</a>";
+}
 const fmt = n => (Number(n) || 0).toLocaleString("ko-KR");
 const num = v => { const n = Number(String(v == null ? "" : v).replace(/[^0-9.-]/g, "")); return isFinite(n) ? n : 0; };
 let toastTimer = null;
@@ -563,7 +571,7 @@ function renderDash() {
   $("#tasks").innerHTML = tasks.map(x =>
     '<label class="chk"><input type="checkbox" data-task="' + esc(x.id) + '"' + (isDone("t:" + x.id) ? " checked" : "") + ">" +
     '<span class="' + (isDone("t:" + x.id) ? "on" : "") + '">' + esc(x.text) +
-    (x.url ? ' <a href="' + esc(x.url) + '" target="_blank" rel="noopener" style="font-size:11.5px">열기</a>' : "") + "</span></label>"
+    (x.url ? " " + outLink(x.url, "열기", ' style="font-size:11.5px"') : "") + "</span></label>"
   ).join("") || '<div class="sub">할 일이 없습니다.</div>';
 
   /* 글 */
@@ -571,7 +579,7 @@ function renderDash() {
   $("#blogHint").textContent = (t.blog ? t.blog.published : 0) + " / " + (t.blog ? t.blog.target : 5) + "건 발행";
   $("#posts").innerHTML = posts.map(p =>
     '<div class="item"><div class="no">' + esc(p.no) + '</div><div class="body">' +
-    '<div class="ttl"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.title) + "</a></div>" +
+    '<div class="ttl">' + outLink(p.url, p.title) + "</div>" +
     '<div class="meta">' + esc(p.product || "") + (p.productUrl ? ' · <a href="' + esc(p.productUrl) + '" target="_blank" rel="noopener">상품 링크</a>' : "") + "</div>" +
     '<div class="row"><span class="tag t-ok">' + esc(p.status || "게시") + "</span>" + (p.warn ? '<span class="tag t-warn">' + esc(p.warn) + "</span>" : "") + (p.photos ? '<span class="tag t-mute">사진 ' + esc(p.photos) + "장</span>" : "") + "</div>" +
     "</div></div>"
@@ -590,11 +598,11 @@ function renderDash() {
   $("#clipHint").textContent = (clipNow.published || 0) + " / " + (clipNow.target || 3) + "건";
   $("#clips").innerHTML = (t.clips || []).map(c =>
     '<div class="item"><div class="no">▶</div><div class="body"><div class="ttl">' + esc(c.title) + "</div>" +
-    '<div class="meta"><a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.url) + "</a></div>" +
+    '<div class="meta">' + outLink(c.url, c.url) + "</div>" +
     '<div class="row"><span class="tag t-wait">' + esc(c.status || "예약") + "</span></div></div></div>"
   ).join("") || '<div class="sub">오늘 클립 기록이 없습니다.</div>';
   $("#clipsYesterday").innerHTML = (t.clipsYesterday || []).map(c =>
-    '<div class="item dim"><div class="no">✓</div><div class="body"><div class="ttl"><a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.title) + "</a></div></div></div>"
+    '<div class="item dim"><div class="no">✓</div><div class="body"><div class="ttl">' + outLink(c.url, c.title) + "</div></div></div>"
   ).join("") || '<div class="sub">기록이 없습니다.</div>';
 
   /* 유튜브 쇼츠 */
@@ -643,7 +651,9 @@ function renderDash() {
     ["https://brandconnect.naver.com/campaign", "🎁 브랜드 커넥트"]
   ];
   $("#quickLinks").innerHTML = links.map(l =>
-    '<a class="btn sm" href="' + esc(/^https?:/.test(l[0]) ? l[0] : withApi(l[0])) + '" target="' + (/^https?:/.test(l[0]) ? "_blank" : "_self") + '" rel="noopener">' + esc(l[1]) + "</a>"
+    (/^https?:/.test(l[0]) && isMaskedUrl(l[0]))
+      ? '<span class="btn sm" style="opacity:.55;cursor:help" title="' + esc(MASK_TITLE) + '">' + esc(l[1]) + "</span>"
+      : '<a class="btn sm" href="' + esc(/^https?:/.test(l[0]) ? l[0] : withApi(l[0])) + '" target="' + (/^https?:/.test(l[0]) ? "_blank" : "_self") + '" rel="noopener">' + esc(l[1]) + "</a>"
   ).join("");
 }
 
@@ -1214,7 +1224,7 @@ function renderTracker() {
     const d = isDone("b:" + i.id);
     return "<tr>" +
       '<td><input type="checkbox" data-done="b:' + esc(i.id) + '" id="' + id + '"' + (d ? " checked" : "") + ' style="width:17px;height:17px;accent-color:#4ade80"></td>' +
-      '<td><b>' + esc(i.name) + "</b><div style=\"font-size:11px;color:var(--muted);margin-top:2px\">응모 " + esc(i.apply || "") + ' · <a href="' + esc(i.url) + '" target="_blank" rel="noopener">캠페인</a></div></td>' +
+      '<td><b>' + esc(i.name) + "</b><div style=\"font-size:11px;color:var(--muted);margin-top:2px\">응모 " + esc(i.apply || "") + ' · ' + outLink(i.url, "캠페인") + '</div></td>' +
       '<td style="white-space:nowrap">' + esc(i.reward || "") + "</td>" +
       "<td>" + ddHTML(i.announce, "11/26~12/04") + (i.announce ? '<div style="font-size:11px;color:var(--muted);margin-top:2px;white-space:nowrap">' + esc(i.announce) + "</div>" : "") + "</td>" +
       "<td>" + ddHTML(i.submitEnd, "미확인") + (i.submitEnd ? '<div style="font-size:11px;color:var(--muted);margin-top:2px;white-space:nowrap">' + esc(i.submitEnd) + " 까지</div>" : "") + "</td>" +
