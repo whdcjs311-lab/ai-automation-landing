@@ -1,7 +1,7 @@
 {
   "meta": {
     "updated": "2026-12-03",
-    "updatedAt": "2026.12.03 22:40 기준 (12/3 블로그 5건 발행·서로이웃 15곳 신청 · 12/3 12:35 유튜브 쇼츠 Suddenly 게시)",
+    "updatedAt": "2026.12.03 18:55 기준 (12/3 18:41 유튜브 쇼츠 The Bat 게시 · 12:35 Suddenly 6시간 성과 반영)",
     "source": "scheduled-actions/🧠-새벽-4시-1분-성과-분석-및-트렌드-업그레이드/notes.md · 💸 수익 점검(12/03 04:01) · 📝 · 🎬 · 📺 notes/learning",
     "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
   },
@@ -176,13 +176,21 @@
     "shorts": {
       "channel": "영화회관",
       "subscribers": 44,
-      "videos": 19,
+      "videos": 20,
       "items": [
         {
-          "title": "대통령을 쏘려고 창문을 잡았는데 (Suddenly)",
+          "title": "날 죽인 범인은 사건을 맡은 형사였다 (The Bat)",
           "views": 0,
           "retention": "—",
-          "tag": "12/03 12:35 게시 · 전체 공개 · 게시 직후(성과 집계 전)",
+          "tag": "12/03 18:41 게시 · 전체 공개 · 게시 직후(성과 집계 전) · 18시 이후 4번째 검증",
+          "postedAt": "2026-12-03 18:41",
+          "url": "https://youtube.com/shorts/dRohWcl_eNU"
+        },
+        {
+          "title": "대통령을 쏘려고 창문을 잡았는데 (Suddenly)",
+          "views": 552,
+          "retention": "35.0%",
+          "tag": "12/03 12:34 · 6시간 10분 · 60분 조회 68 · 60분 Shorts 피드 65/기타 3 · 계속 35.0% → 피드 정상",
           "postedAt": "2026-12-03 12:35",
           "url": "https://youtube.com/shorts/6SKzNlXGCeQ"
         },
@@ -190,7 +198,7 @@
           "title": "남편을 찾아준 남자가 남편을 죽이러 왔다 (Woman on the Run)",
           "views": 1,
           "retention": "97%(계속 —)",
-          "tag": "12/02 18:37 · 18시간 · 유효 1 · Shorts 피드 0(직접 입력 100%) → 배포 실패",
+          "tag": "12/02 18:37 · 24시간 · 유입 직접 입력/알 수 없음 100% = Shorts 피드 0 → 배포 실패(규칙 16)",
           "postedAt": "2026-12-02 18:37",
           "url": "https://youtube.com/shorts/U6IHtwGLkFk"
         },
@@ -259,7 +267,7 @@
           "url": "https://youtube.com/shorts/h_o38-_j0_0"
         }
       ],
-      "note": "12/03 12:35 Suddenly(1954) 게시(36초·나레이션 43.1%) · 12/02 21:30 편은 크레딩 소진으로 발행 없음 · 18시 이후 업로드 3편 연속 Shorts 피드 0 → 저녁 17:30·밤 20:30 실험 제안 유지"
+      "note": "12/03 18:41 The Bat(1959) 게시(36초·나레이션 44.7%) · 12:34 Suddenly 6시간 조회 552·60분 피드 65로 낮 슬롯 정상 · 18시 이후 업로드 4번째(The Bat) 60분 피드 값 확인 대기 · 저녁 17:30·밤 20:30 앞당김 실험은 태은님 확인 대기"
     },
     "engage": {
       "afterPublishTarget": 15,
