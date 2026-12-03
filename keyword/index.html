@@ -353,7 +353,7 @@ function renderAll(){
       const hrs = (Date.now() - tt) / 3600000;
       const nx = new Date(tt + 3600000);
       const hh = String(nx.getHours()).padStart(2,'0');
-      const note = hrs < 3 ? `다음 갱신 ${hh}:00경` : '갱신이 지연되고 있습니다 — 다음 정각에 자동 재시도';
+      const note = hrs < 3 ? `다음 갱신 ${hh}:00경` : `⚠️ ${Math.floor(hrs)}시간 지연 · 다음 정각에 자동 재시도`;
       lines = lines.map(s => /다음 갱신/.test(s) ? s.replace(/다음 갱신.*$/, note) : s);
     }
     planEl.textContent = lines.join('\n');
