@@ -1,7 +1,7 @@
 {
   "meta": {
     "updated": "2026-12-03",
-    "updatedAt": "2026.12.03 22:40 기준 (12/3 블로그 5건 발행·서로이웃 15곳 신청)",
+    "updatedAt": "2026.12.03 22:40 기준 (12/3 블로그 5건 발행·서로이웃 15곳 신청 · 12/3 12:35 유튜브 쇼츠 Suddenly 게시)",
     "source": "scheduled-actions/🧠-새벽-4시-1분-성과-분석-및-트렌드-업그레이드/notes.md · 💸 수익 점검(12/03 04:01) · 📝 · 🎬 · 📺 notes/learning",
     "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
   },
@@ -176,21 +176,29 @@
     "shorts": {
       "channel": "영화회관",
       "subscribers": 44,
-      "videos": 18,
+      "videos": 19,
       "items": [
+        {
+          "title": "대통령을 쏘려고 창문을 잡았는데 (Suddenly)",
+          "views": 0,
+          "retention": "—",
+          "tag": "12/03 12:35 게시 · 전체 공개 · 게시 직후(성과 집계 전)",
+          "postedAt": "2026-12-03 12:35",
+          "url": "https://youtube.com/shorts/6SKzNlXGCeQ"
+        },
         {
           "title": "남편을 찾아준 남자가 남편을 죽이러 왔다 (Woman on the Run)",
           "views": 1,
-          "retention": "97%",
-          "tag": "12/02 18:37 · Shorts 피드 0 (조회 1, 평균 조회율 97% → 콘텐츠 정상·배포 실패)",
+          "retention": "97%(계속 —)",
+          "tag": "12/02 18:37 · 18시간 · 유효 1 · Shorts 피드 0(직접 입력 100%) → 배포 실패",
           "postedAt": "2026-12-02 18:37",
           "url": "https://youtube.com/shorts/U6IHtwGLkFk"
         },
         {
           "title": "죽으러 간 남자의 이름은 신문이 지어냈다 (Meet John Doe)",
           "views": 993,
-          "retention": "23.8%",
-          "tag": "12/02 12:52 · 배포 정상 · 계속 시청 23.8% · 24시간 판정 대기",
+          "retention": "33.8%(계속 23.8%)",
+          "tag": "12/02 12:52 · 24시간 유효 247(25%) · 평균 조회율 33.8% · Shorts 피드 97% → 배포 정상",
           "postedAt": "2026-12-02 12:52",
           "url": "https://youtube.com/shorts/6TwymOsvXcE"
         },
@@ -251,7 +259,7 @@
           "url": "https://youtube.com/shorts/h_o38-_j0_0"
         }
       ],
-      "note": "12/02 21:30 편은 크레딧 소진으로 발행 없음(업로드 2편) · 12/01 저녁부터 18시 이후 3편 연속 Shorts 피드 0 → 저녁 17:30·밤 20:30 실험"
+      "note": "12/03 12:35 Suddenly(1954) 게시(36초·나레이션 43.1%) · 12/02 21:30 편은 크레딩 소진으로 발행 없음 · 18시 이후 업로드 3편 연속 Shorts 피드 0 → 저녁 17:30·밤 20:30 실험 제안 유지"
     },
     "engage": {
       "afterPublishTarget": 15,
