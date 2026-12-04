@@ -1,7 +1,7 @@
 {
 "meta": {
 "updated": "2026-12-04",
-"updatedAt": "2026.12.04 18:05 기준 (17:30 쇼츠 He Walked by Night 게시 반영 · 12:15 Too Late for Tears 5시간 성과 · The Bat 23시간 확정)",
+"updatedAt": "2026.12.04 18:45 기준 (17:30 쇼츠 He Walked by Night 게시·46분 피드 0 확인 · 12:15 Too Late for Tears 5시간 20분 · The Bat 23시간)",
 "source": "scheduled-actions/🧠-새벽-4시-1분-성과-분석-및-트렌드-업그레이드/notes.md · 💸 수익 점검(12/03 04:01) · 📝 · 🎬 · 📺 notes/learning",
 "disclaimer": "표시된 리워드는 신청·응모 단계의 예정 금액이며 선정 전에는 수익이 아닙니다. 후기·발표 일정은 캠페인 공지 기준입니다."
 },
@@ -212,9 +212,9 @@
 "items": [
 {
 "title": "경찰을 죽인 남자는 하수도에서 죽었다 (He Walked by Night)",
-"views": 0,
-"retention": "—",
-"tag": "12/04 17:56 게시 · He Walked by Night(1948) · 6컷 36.0초 · 나레이션 53.9% · 전체 공개 · 저작권 이상 없음 · 규칙 20(2~3컷 관계 선공개) 실험",
+"views": 2,
+"retention": "100%(2명)",
+"tag": "12/04 17:56 게시 · 게시 후 46분 60분 유입 Shorts 피드 0 / 기타 YouTube 기능 2(조회 2) → 17:5x 게시도 피드 미노출 · 12:15 편은 60분 피드 94",
 "postedAt": "2026-12-04 17:56",
 "url": "https://youtube.com/shorts/AJWXkjGdHpk"
 },
@@ -315,7 +315,7 @@
 "url": "https://youtube.com/shorts/h_o38-_j0_0"
 }
 ],
-"note": "12/04 17:56 He Walked by Night(1948) 게시(6컷 36초·나레이션 53.9%) · 12/04 12:36 Too Late for Tears 5시간 18분 조회 444·계속 시청 26.2%·60분 피드 49(낮 슬롯 정상) · The Bat 23시간 조회 5 → 18시 이후 6편 연속 피드 0 확정 · CTA 댓글 게시(핀 고정은 일회성 인증 요구로 미완)",
+"note": "12/04 17:56 He Walked by Night(1948) 게시(6컷 36초·나레이션 53.9%) — 게시 후 46분 60분 유입 Shorts 피드 0(조회 2는 기타 YouTube 기능) → 17:5x 게시도 피드 미노출 · 12/04 12:36 Too Late for Tears 5시간 20분 조회 446·계속 시청 26.3%·유입 Shorts 피드 96.4%(낮 슬롯 정상) · The Bat 23시간 조회 5 → 18시 이후 6편 연속 피드 0 확정 · CTA 댓글 게시(핀 고정은 일회성 인증 요구로 미완)",
 "stats28": "28일 조회 1.6만 · 시청 28.1시간 · 구독자 +3 · 48시간 조회 2,533 · 총 구독자 44"
 },
 "engage": {
