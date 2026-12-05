@@ -592,7 +592,7 @@ function renderDash() {
   $("#taskCount").textContent = doneCount + " / " + tasks.length + " 완료";
   $("#tasks").innerHTML = tasks.map(x =>
     '<label class="chk"><input type="checkbox" data-task="' + esc(x.id) + '"' + (isDone("t:" + x.id) ? " checked" : "") + ">" +
-    '<span class="' + (isDone("t:" + x.id) ? "on" : "") + '">' + esc(x.text) +
+    '<span class="' + (isDone("t:" + x.id) ? "on" : "") + '">' + esc(x.text || x.t || "") +
     (x.url ? " " + outLink(x.url, "열기", ' style="font-size:11.5px"') : "") + "</span></label>"
   ).join("") || '<div class="sub">할 일이 없습니다.</div>';
 
