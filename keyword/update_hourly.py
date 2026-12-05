@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""키워드 스팟 — 매시간 실시간 키워드 자동 갱신.
+"""키워드 스팟 — 3시간마다 실시간 키워드 자동 갱신.
 
 공개 실시간 피드(구글 트렌드 한국 + 구글 뉴스 한국 토픽 RSS)를 표준 라이브러리만으로
 읽어 중복 제거·분류·스코어링한 뒤 상위 15개 키워드로 keyword/data.json 을 다시 쓰고,
@@ -10,7 +10,7 @@ keyword/build.py 로 index.html 내장 폴백까지 맞춘다.
     python3 keyword/update_hourly.py --dry-run  # 수집·생성만 하고 파일은 건드리지 않음
     python3 keyword/update_hourly.py --no-build # data.json 만 갱신
 
-GitHub Actions(.github/workflows/update-keywords.yml)에서 매시간 정각에 실행된다.
+3시간마다 자동 실행되는 갱신 루틴(하루 8회)이 이 스크립트를 돌려 변경분을 커밋·푸시한다.
 모든 피드를 하나도 못 읽으면 data.json 을 건드리지 않고 종료 코드 1로 끝난다.
 """
 from __future__ import annotations
@@ -965,8 +965,12 @@ def make_entry(idx, b, ratio, now):
     }
 
 
+# 키워드 스팟 갱신 주기(시간) — ⏱️ 스케줄(every: 3h)과 맞춘다. 바꾸면 index.html 의 REFRESH_H 도 같이 바꾼다.
+REFRESH_HOURS = 3
+
+
 def make_strategy(entries, now):
-    nxt = (now + timedelta(hours=1)).replace(minute=0, second=0, microsecond=0)
+    nxt = now + timedelta(hours=REFRESH_HOURS)
     lines = []
     for i, e in enumerate(entries[:6]):
         lines.append(f"{i + 1}. {e['rank']}순위 '{e['kw']}' — {e['angle']} · {e['ch']}")
@@ -974,7 +978,7 @@ def make_strategy(entries, now):
         "7. 투자·경제 글은 매수·매도 추천 없이 계산 예시와 체크리스트만 — 유사투자자문 리스크 회피",
         "8. 쇼핑 글은 실측·반품비가 확인된 상품만, 5만 원 이하를 우선으로 링크 배분",
         "9. 방송·연예 키워드는 19:30 클립 슬롯에서 3초 훅으로 재활용",
-        f"10. 이 목록은 매시간 정각에 자동 갱신됩니다 — 다음 갱신 {nxt.strftime('%H:%M')} KST",
+        f"10. 이 목록은 {REFRESH_HOURS}시간마다 자동 갱신됩니다 — 다음 갱신 약 {nxt.strftime('%H:%M')} KST",
     ]
     return lines[:10]
 
@@ -1021,9 +1025,10 @@ def main(argv):
     meta.update(
         {
             "updated": now.strftime("%Y-%m-%d"),
-            "updatedAt": now.strftime("%Y.%m.%d %H:%M 기준 (매시간 자동 갱신)"),
+            "updatedAt": now.strftime("%Y.%m.%d %H:%M")
+            + f" 기준 ({REFRESH_HOURS}시간마다 자동 갱신)",
             "updatedISO": now.isoformat(timespec="seconds"),
-            "routines": "매시간 정각 자동 갱신 (구글 트렌드 + 구글 뉴스 RSS)",
+            "routines": f"{REFRESH_HOURS}시간마다 자동 갱신 (구글 트렌드 + 구글 뉴스 RSS)",
             "sources": "구글 트렌드 한국 실시간 검색어(trends.google.com/trending/rss?geo=KR) · "
                        "구글 뉴스 한국 토픽 RSS(경제·연예·IT/과학·대한민국) · "
                        "구글 뉴스 검색 RSS(패션·할인·체험단·연말정산)",

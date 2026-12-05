@@ -8,16 +8,15 @@
 |---|---|
 | `index.html` | 대시보드 본체 (디자인·표·AI 분석·상세 패널). 내장 폴백 데이터 포함 |
 | `data.json` | 현재 데이터. **갱신은 이 파일만 고치면 된다** |
-| `update_hourly.py` | 실시간 피드 → 분류·스코어링 → `data.json` → `build.py` (매시간 자동) |
+| `update_hourly.py` | 실시간 피드 → 분류·스코어링 → `data.json` → `build.py` (3시간마다 자동) |
 | `build.py` | `data.json` → `index.html` 내장 폴백 주입 |
 
-## 매시간 자동 갱신 (GitHub Actions)
+## 3시간마다 자동 갱신 (하루 8회)
 
-`.github/workflows/update-keywords.yml` 이 **매시간 정각마다** `python3 keyword/update_hourly.py` 를 실행하고,
-변경이 있으면 `keyword/data.json`·`keyword/index.html` 을 커밋·푸시한다. GitHub Pages(레거시 빌드)가 자동 배포한다.
+3시간마다 자동 실행되는 갱신 루틴이 `python3 keyword/update_hourly.py` 를 실행하고,
+변경이 있으면 `keyword/data.json`·`keyword/index.html` 을 커밋·푸시한다. GitHub Pages 가 자동 배포한다.
 
-- 실행: 매시간 정각(`cron: '0 * * * *'`) + 수동 실행(`workflow_dispatch`)
-- 수동 실행: `gh workflow run update-keywords.yml -R whdcjs311-lab/ai-automation-landing`
+- 실행: 3시간 간격(하루 8회, ⏱️ 스케줄 `every: 3h`) · 주기를 바꾸면 `update_hourly.py` 의 `REFRESH_HOURS` 와 `index.html` 의 `REFRESH_H` 를 같이 바꿔야 '다음 갱신' 표기가 맞는다
 - 직접 돌려보기: `python3 keyword/update_hourly.py` (`--dry-run` 은 파일을 건드리지 않고 결과만 출력)
 
 ### 수집 소스 (모두 공개 피드, 표준 라이브러리만 사용)
@@ -42,8 +41,8 @@
 
 ## 수동으로 문안을 손볼 때
 
-새벽 4:01 성과 분석 작업이 AI로 정리한 키워드를 넣는 경우처럼, 손으로 다듬은 데이터는 다음 정각 자동 갱신 때 실시간 데이터로 교체된다.
-손으로 넣은 값을 유지하려면 그 시간대의 워크플로를 잠시 멈추거나(`gh workflow disable update-keywords.yml`) 사전(`PROFILES`)을 고치는 편이 낫다.
+새벽 4:01 성과 분석 작업이 AI로 정리한 키워드를 넣는 경우처럼, 손으로 다듬은 데이터는 다음 자동 갱신(3시간 뒤) 때 실시간 데이터로 교체된다.
+손으로 넣은 값을 유지하려면 그 시간대의 갱신 루틴을 잠시 멈추거나 사전(`PROFILES`)을 고치는 편이 낫다.
 
 ## AI 분석
 
